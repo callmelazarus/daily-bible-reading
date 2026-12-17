@@ -12,6 +12,7 @@ Last updated: 2026-12-16
 - Polished the header: removed the small Today/year text, adjusted spacing around the date and buttons, added a subtle Today-button highlight.
 - Talked through ways to protect the 5,000 calls/month quota. The owner added a per-visitor rate limit in the Vercel Firewall. A longer cache is still open.
 - Everything is committed and pushed on `feature/app`.
+- Added a sword emoji (🗡️) favicon, and a `CLAUDE.md` asking that this progress doc be updated whenever work is done. The owner also added the deployed site link to the README (https://daily-bible-reading-5solas.vercel.app/). `feature/app` is the default branch on GitHub; there is no `main` there.
 
 ## Status
 Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `main`). Runs locally with `npm run dev`. Deployed to Vercel with `API_BIBLE_KEY` set.
@@ -21,6 +22,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **UI:** responsive page ported from the mockup. Date, Prev/Next, date picker, Today button, four reading tabs (sticky), dark mode, phone and desktop layouts. Today button text is tinted when viewing today.
 - **Translations:** NIV (default) and NLT through API.Bible, chosen from the header dropdown and remembered per device. Footer shows the copyright notice API.Bible returns for each passage.
 - **Passage function:** `/api/passage` takes `q` (reference) and `t` (translation). It only accepts references from the plan, in canonical form, with no other query params. The key stays server-side (`API_BIBLE_KEY`).
+- **Favicon:** sword emoji (🗡️) as the browser tab icon. The phone home-screen icon is still the brown book square.
 - **Install to phone:** web manifest, icons and a service worker that caches the app shell only, never passage text.
 - **Local dev:** `npm run dev` also serves `/api/passage` (reads `.env.local`).
 - **Tests:** 47 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
