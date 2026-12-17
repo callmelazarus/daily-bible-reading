@@ -81,3 +81,7 @@ export function createApp(root, deps = {}) {
 if (typeof document !== 'undefined' && document.getElementById('app')) {
   createApp(document.getElementById('app'));
 }
+
+if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && import.meta.env?.PROD) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
+}

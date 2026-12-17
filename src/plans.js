@@ -1,4 +1,4 @@
-import oneYear from '../plans/one-year-bible.json';
+import oneYear from '../plans/one-year-bible.json' with { type: 'json' };
 import { planKey } from './dates.js';
 
 export const plans = [oneYear];
