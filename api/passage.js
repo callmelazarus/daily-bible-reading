@@ -2,7 +2,8 @@ import { COPYRIGHT, buildEsvUrl, isAllowedRef, normalizeRef } from '../lib/esv.j
 
 export default async function handler(req, res) {
   const q = req.query?.q;
-  if (!isAllowedRef(q)) return res.status(400).json({ error: 'Unknown passage' });
+  const onlyQ = Object.keys(req.query || {}).every((k) => k === 'q');
+  if (!onlyQ || !isAllowedRef(q) || q !== normalizeRef(q)) return res.status(400).json({ error: 'Unknown passage' });
   const key = process.env.ESV_API_KEY;
   if (!key) return res.status(500).json({ error: 'Server is not configured' });
 

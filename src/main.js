@@ -65,8 +65,9 @@ export function createApp(root, deps = {}) {
     }
   }
 
-  const selectDay = (d) => { day = d; tab = 0; load(); };
-  const selectTab = (i) => { tab = i; load(); };
+  const toTop = () => window.scrollTo(0, 0);
+  const selectDay = (d) => { day = d; tab = 0; toTop(); load(); };
+  const selectTab = (i) => { tab = i; toTop(); load(); };
 
   $('.prev').onclick = () => selectDay(shiftDay(day, -1));
   $('.next').onclick = () => selectDay(shiftDay(day, 1));

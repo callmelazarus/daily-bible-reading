@@ -23,6 +23,16 @@ describe('/api/passage', () => {
     expect(res.statusCode).toBe(400);
     expect(fetch).not.toHaveBeenCalled();
   });
+  it('400 for extra query params or a non-canonical q, no ESV call', async () => {
+    expect((await run({ q: 'Psalm 23:1-6', x: '1' })).statusCode).toBe(400);
+    expect((await run({ q: 'Psalm  23:1-6' })).statusCode).toBe(400);
+    expect((await run({ q: 'Genesis 50:1 - Exodus 2:10' })).statusCode).toBe(400);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it('accepts the canonical cross-book ref', async () => {
+    fetch.mockResolvedValue({ ok: true, status: 200, json: async () => ({ passages: ['<p>x</p>'] }) });
+    expect((await run({ q: 'Genesis 50:1-Exodus 2:10' })).statusCode).toBe(200);
+  });
   it('500 when the key is unset, no ESV call', async () => {
     delete process.env.ESV_API_KEY;
     const res = await run({ q: 'Psalm 23:1-6' });

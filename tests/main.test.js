@@ -69,6 +69,15 @@ describe('createApp', () => {
     expect(root.querySelector('.passage').textContent).not.toContain('first');
   });
 
+  it('scrolls to the top when switching tab or day', async () => {
+    const spy = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    const app = createApp(root, { fetchPassage: async (r) => ok(r) });
+    app.selectTab(1);
+    app.selectDay(new Date(2025, 5, 1));
+    expect(spy).toHaveBeenCalledTimes(2);
+    spy.mockRestore();
+  });
+
   it('ignores an empty date picker value', async () => {
     createApp(root, { fetchPassage: async (r) => ok(r) });
     await tick();
