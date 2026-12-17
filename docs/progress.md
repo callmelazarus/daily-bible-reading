@@ -1,8 +1,15 @@
 # Progress
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Log
+
+### 2026-12-17 — Design: tap to show, Continue, chronological plan
+- Checked API.Bible's real limits: 5,000 calls per month (a call costs one regardless of verse count) and a silent 200-verse cap per passage. A test call showed truncation is detectable: the returned `id` ends early and `verseCount` is 200. Chapter-only ranges like `GEN.1-GEN.3` work.
+- Decided with the owner: switching days shows only the readings and a Show verses button (no API call); a Continue button loads the rest of a reading over 200 verses (chosen over auto-stitching, to save calls).
+- Wrote `docs/superpowers/specs/2026-12-17-tap-to-show-and-chronological-plan-design.md`. Awaiting the owner's review before an implementation plan.
+- Committed and pushed the chronological plan JSON (`6802a5e`).
+- Built a throwaway clickable mockup of the new behavior at `mockup/tap-to-show.html` (real plan data for both plans, placeholder text, a call counter).
 
 ### 2026-12-16 — First build, ESV to API.Bible switch, polish
 - Read the One Year Bible PDF and generated `plans/one-year-bible.json` (365 days, 4 readings each).
@@ -41,7 +48,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 ## Open items
 - **Cache length:** responses use a 1-hour CDN cache. Raising it (and adding a browser cache) would further limit API calls, but the NIV/NLT terms on caching have not been checked.
 - **Monthly quota:** 5,000 API.Bible calls a month. Normal one-person use is a few hundred. Usage should be watched in the API.Bible dashboard.
-- **Long passages:** only a handful of the longest readings were tested against API.Bible; the full set has not been.
+- **Long passages:** API.Bible returns at most 200 verses per call and cuts off the rest. The design (tap to show + Continue button) handles it; not built yet.
 - **Vercel deploy:** whether the function bundles the plan JSON correctly on Vercel has not been confirmed end to end.
 - **Phone check:** the layout, poetry and heading styles have not been checked on a real phone.
 - **Truncation notice:** no message is shown if a passage is returned shortened, and a blank API response shows as an empty page.
