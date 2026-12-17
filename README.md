@@ -3,6 +3,8 @@
 Shows the four daily readings of The One Year® Bible Reading Plan, in the NIV (default) or NLT, with day navigation.
 Static Vite page + one Vercel function (`/api/passage`) that holds the API.Bible key.
 
+Deployed site: https://daily-bible-reading-5solas.vercel.app/
+
 ## Bible text: API.Bible
 All passage text comes from [API.Bible](https://scripture.api.bible/), which provides the NIV and NLT used here.
 
