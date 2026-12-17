@@ -1,0 +1,8038 @@
+{
+  "id": "one-year-bible",
+  "name": "The One Year® Bible Reading Plan",
+  "source": "https://bibleinayearonline.com",
+  "copyright": "The One Year® Bible Reading Plan. Copyright © 1985, 1986, 1987, 1989, 1991, 1996, 2004, Tyndale House Publishers. Used by permission of Tyndale House Publishers. All rights reserved.",
+  "days": [
+    {
+      "month": 1,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 1:1-2:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 1:1-2:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 1:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:1-6"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 3:1-4:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 2:13-3:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 2:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:7-9"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 5:1-7:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 3:7-4:11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 3:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:10-19"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 8:1-10:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 4:12-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 4:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:20-23"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 11:1-13:4"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 5:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 5:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:24-28"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 13:5-15:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 5:27-48"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 6:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1:29-33"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 16:1-18:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 6:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 7:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 2:1-5"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 18:16-19:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 6:25-7:14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 8:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 2:6-15"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 20:1-22:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 7:15-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 9:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 2:16-22"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 23:1-24:51"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 8:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 9:13-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:1-6"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 24:52-26:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 8:18-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 10:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:7-8"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 26:17-27:46"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 9:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 10:16-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:9-10"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 28:1-29:35"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 9:18-38"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 11:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:11-12"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 30:1-31:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 10:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 12:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:13-15"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 31:17-32:12"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 10:24-11:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 13:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:16-18"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 32:13-34:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 11:7-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 14:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:19-20"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 35:1-36:43"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 12:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 15:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:21-26"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 37:1-38:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 12:22-45"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 16:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:27-32"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 39:1-41:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 12:46-13:23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 17:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 3:33-35"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 41:17-42:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 13:24-46"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4:1-6"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 42:18-43:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 13:47-14:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:16-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4:7-10"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 44:1-45:28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 14:13-36"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:37-50"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4:11-13"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 46:1-47:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 15:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 19:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4:14-19"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 48:1-49:33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 15:29-16:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 20:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4:20-27"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Genesis 50:1 - Exodus 2:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 16:13-17:9"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 21:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 5:1-6"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 2:11-3:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 17:10-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 22:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 5:7-14"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 4:1-5:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 18:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 22:19-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 5:15-21"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 5:22-7:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 18:21-19:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 23:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 5:22-23"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 8:1-9:35"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 19:13-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 24:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:1-5"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 10:1-12:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 20:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 25:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:6-11"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 12:14-13:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 20:29-21:22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 25:16-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:12-15"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 13:17-15:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 21:23-46"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 26:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:16-19"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 15:19-17:7"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 22:1-33"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 27:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:20-26"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 17:8-19:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 22:34-23:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 27:7-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 6:27-35"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 19:16-21:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 23:13-39"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 28:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 7:1-5"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 21:22-23:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 24:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 29:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 7:6-23"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 23:14-25:40"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 24:29-51"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 30:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 7:24-27"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 26:1-27:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 25:1-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 8:1-11"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 28:1-43"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 25:31-26:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:9-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 8:12-13"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 29:1-30:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 26:14-46"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:19-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 8:14-26"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 30:11-31:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 26:47-68"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 32:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 8:27-32"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 32:1-33:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 26:69-27:14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 33:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 8:33-36"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 34:1-35:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 27:15-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 33:12-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 9:1-6"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 35:10-36:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 27:32-66"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 34:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 9:7-8"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 37:1-38:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Matthew 28:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 34:11-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 9:9-10"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Exodus 39:1-40:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 1:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 35:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 9:11-12"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 1:1-3:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 1:29-2:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 35:17-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 9:13-18"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 4:1-5:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 2:13-3:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 36:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:1-2"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 6:1-7:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 3:7-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:3-4"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 7:28-9:6"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 3:31-4:25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:12-29"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:5"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 9:7-10:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 4:26-5:20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:30-40"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:6-7"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 11:1-12:8"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 5:21-43"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 38:1-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:8-9"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 13:1-59"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 6:1-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 39:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:10"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 14:1-57"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 6:30-56"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 40:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:11-12"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 15:1-16:28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 7:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 40:11-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:13-14"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 16:29-18:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 7:24-8:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 41:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:15-16"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 19:1-20:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 8:11-38"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 42:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:17"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 20:22-22:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 9:1-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 43:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:18"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 22:17-23:44"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 9:30-10:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 44:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:19"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 24:1-25:46"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 10:13-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 44:9-26"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:20-21"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 25:47-27:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 10:32-52"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 45:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:22"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Leviticus 27:14-Numbers 1:54"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 11:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 46:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:23"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 2:1-3:51"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 11:27-12:17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 47:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:24-25"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 4:1-5:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 12:18-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 48:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:26"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 6:1-7:89"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 12:38-13:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 49:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:27-28"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 8:1-9:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 13:14-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 50:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:29-30"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 10:1-11:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 14:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 51:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10:31-32"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 11:24-13:33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 14:22-52"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 52:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:1-3"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 14:1-15:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 14:53-72"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 53:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:4"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 15:17-16:40"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 15:1-47"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 54:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:5-6"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 16:41-18:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Mark 16:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 55:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:7"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 19:1-20:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 1:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 56:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:8"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 21:1-22:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 1:26-56"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 57:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:9-11"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 22:21-23:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 1:57-80"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 58:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:12-13"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 24:1-25:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 2:1-35"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 59:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:14"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 26:1-51"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 2:36-52"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 60:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:15"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 26:52-28:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 3:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 61:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:16-17"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 28:16-29:40"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 3:23-38"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 62:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:18-19"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 30:1-31:54"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 4:1-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 63:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:20-21"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 32:1-33:39"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 4:31-5:11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 64:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:22"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 33:40-35:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 5:12-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 65:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:23"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Numbers 36:1-Deut 1:46"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 5:29-6:11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 66:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:24-26"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 2:1-3:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 6:12-38"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 67:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:27"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 4:1-49"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 6:39-7:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 68:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:28"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 5:1-6:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 7:11-35"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 68:19-35"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 11:29-31"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 7:1-8:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 7:36-8:3"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 69:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:1"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 9:1-10:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 8:4-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 69:19-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:2-3"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 11:1-12:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 8:22-39"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 70:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:4"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 13:1-15:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 8:40-9:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 71:1-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:5-7"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 16:1-17:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 9:7-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 72:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:8-9"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 18:1- 20:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 9:28-50"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 73:1-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:10"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 21:1-22:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 9:51-10:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 74:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:11"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 23:1-25:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 10:13-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 75:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:12-14"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 26:1-27:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 10:38-11:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 76:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:15-17"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 28:1-68"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 11:14-36"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 77:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:18"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 29:1-30:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 11:37-12:7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:1-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:19-20"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 31:1-32:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 12:8-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:32-55"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:21-23"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 32:28-52"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 12:35-59"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:56-64"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:24"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 33:1-29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 13:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:65-72"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:25"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Deuteronomy 34:1- Joshua 2:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 13:22-14:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 79:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:26"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 3:1-4:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 14:7-35"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 80:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 12:27-28"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 5:1-7:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 15:1-32"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 81:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:1"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 7:16-9:2"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 16:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 82:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:2-3"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 9:3-10:43"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 16:19-17:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 83:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:4"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 11:1-12:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 17:11-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 84:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:5-6"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 13:1-14:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 18:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 85:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:7-8"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 15:1-63"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 18:18-43"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 86:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:9-10"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 16:1-18:28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 19:1-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 87:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:11"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 19:1-20:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 19:28-48"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 88:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:12-14"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 21:1-22:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 20:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:15-16"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 22:21-23:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 20:27-47"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:14-37"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:17-19"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joshua 24:1-33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 21:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:38-52"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:20-23"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 1:1-2:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 21:29-22:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 90:1-91:16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13:24-25"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 2:10-3:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 22:14-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 92:1-93:5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:1-2"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 4:1-5:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 22:35-53"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 94:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:3-4"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 6:1-40"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 22:54-23:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 95:1-96:13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:5-6"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 7:1-8:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 23:13-43"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 97:1-98:9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:7-8"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 8:18-9:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 23:44-24:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 99:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:9-10"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 9:22-10:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Luke 24:13-53"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 100:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:11-12"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 11:1-12:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 1:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 101:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:13-14"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 13:1-14:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 1:29-51"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 102:1-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:15-16"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 15:1-16:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 2:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 103:1-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:17-19"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 17:1-18:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 3:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 104:1-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:20-21"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 19:1-20:48"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 3:22-4:3"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 104:24-35"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:22-24"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Judges 21:1-Ruth 1:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 4:4-42"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:25"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ruth 2:1-4:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 4:43-54"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:16-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:26-27"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 1:1-2:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 5:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:37-45"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:28-29"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 2:22-4:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 5:24-47"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:30-31"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 5:1-7:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 6:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:13-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:32-33"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 8:1-9:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 6:22-42"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:32-48"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 14:34-35"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 10:1-11:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 6:43-71"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 107:1-43"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:1-3"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 12:1-13:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 7:1-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 108:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:4"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 14:1-52"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 7:31-53"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 109:1-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:5-7"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 15:1-16:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 8:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 110:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:8-10"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 17:1-18:4"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 8:21-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 111:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:11"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 18:5-19:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 8:31-59"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 112:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:12-14"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 20:1-21:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 9:1-41"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 113:1-114:8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:15-17"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 22:1-23:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 10:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 115:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:18-19"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 24:1-25:44"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 10:22-42"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 116:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:20-21"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 26:1-28:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 11:1-54"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 117:1-2"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:22-23"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Samuel 29:1-31:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 11:55-12:19"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 118:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:24-26"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 1:1-2:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 12:20-50"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 118:19-29"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:27-28"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 2:12-3:39"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 13:1-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:29-30"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 4:1-6:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 13:31-14:14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:17-32"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:31-32"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 7:1-8:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 14:15-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:33-48"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 15:33"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 9:1-11:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 15:1-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:49-64"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:1-3"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 12:1-31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 16:1-33"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:65-80"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:4-5"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 13:1-39"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 17:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:81-96"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:6-7"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 14:1-15:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 18:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:97-112"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:8-9"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 15:23-16:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 18:25-19:22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:113-128"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:10-11"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 17:1-29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 19:23-42"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:129-152"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:12-13"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 18:1-19:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 20:1-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:153-176"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:14-15"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 19:11-20:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "John 21:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 120:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:16-17"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 20:14-21:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 1:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 121:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:18"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 22:1-23:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 2:1-47"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 122:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:19-20"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Samuel 23:24-24:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 3:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 123:1-4"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:21-23"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 1:1-53"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 4:1-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 124:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:24"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 2:1-3:2"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 5:1-42"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 125:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:25"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 3:3-4:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 6:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 126:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:26-27"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 5:1-6:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 7:1-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 127:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:28-30"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 7:1-51"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 7:30-50"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 128:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16:31-33"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 8:1-66"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 7:51-8:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 129:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:1"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 9:1-10:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 8:14-40"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 130:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:2-3"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 11:1-12:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 9:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 131:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:4-5"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 12:20-13:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 9:26-43"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 132:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:6"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 14:1-15:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 10:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 133:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:7-8"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 15:25-17:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 10:24-48"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 134:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:9-11"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 18:1-46"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 11:1-30"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 135:1-21"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:12-13"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 19:1-21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 12:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 136:1-26"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:14-15"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 20:1-21:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 12:24-13:15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 137:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:16"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Kings 22:1-53"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 13:16-41"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 138:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:17-18"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 1:1-2:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 13:42-14:7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 139:1-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:19-21"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 3:1-4:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 14:8-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 140:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:22"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 4:18-5:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 15:1-35"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 141:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:23"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 6:1-7:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 15:36-16:15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 142:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:24-25"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 8:1-9:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 16:16-40"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 143:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:26"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 9:14-10:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 17:1-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 144:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 17:27-28"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 10:32-12:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 18:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 145:1-21"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:1"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 13:1-14:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 18:23-19:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 146:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:2-3"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 15:1-16:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 19:13-41"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 147:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:4-5"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 17:1-18:12"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 20:1-38"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 148:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:6-7"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 18:13-19:37"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 21:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 149:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:8"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 20:1-22:2"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 21:18-36"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 150:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:9-10"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 22:3-23:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 21:37-22:16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 1:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:11-12"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Kings 23:31-25:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 22:17-23:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 2:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:13"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 1:1-2:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 23:11-35"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 3:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:14-15"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 2:18-4:4"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 24:1-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 4:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:16-18"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 4:5-5:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 25:1-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 5:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:19"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 5:18-6:81"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 26:1-32"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 6:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:20-21"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 7:1-8:40"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 27:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 7:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:22"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 9:1-10:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 27:21-44"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 8:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 18:23-24"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 11:1-12:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Acts 28:1-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 9:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:1-3"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 12:19-14:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 1:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 9:13-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:4-5"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 15:1-16:36"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 1:18-32"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 10:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:6-7"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 16:37-18:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 2:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 10:16-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:8-9"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 19:1-21:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 2:25-3:8"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 11:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:10-12"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 22:1-23:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 3:9-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 12:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:13-14"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 24:1-26:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 4:1-12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 13:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:15-16"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 26:12-27:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 4:13-5:5"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 14:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:17"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "1 Chronicles 28:1-29:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 5:6-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 15:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:18-19"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 1:1-3:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 6:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 16:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:20-21"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 4:1-6:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 7:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 17:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:22-23"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 6:12-8:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 7:14-8:8"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:24-25"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 8:11-10:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 8:9-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:16-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:26"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 11:1-13:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 8:26-39"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18:37-50"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19:27-29"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 14:1-16:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 9:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 19:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:1"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 17:1-18:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 9:25-10:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 20:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:2-3"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 19:1-20:37"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 10:14-11:12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 21:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:4-6"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 21:1-23:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 11:13-36"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 22:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:7"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 24:1-25:28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 12:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 22:19-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:8-10"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 26:1-28:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 13:1-14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 23:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:11"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 29:1-36"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 14:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 24:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:12"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 30:1-31:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 15:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 25:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:13-15"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 32:1-33:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 15:23-16:9"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 25:16-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:16-18"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 33:14-34:33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Romans 16:10-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 26:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:19"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "2 Chronicles 35:1-36:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 1:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 27:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:20-21"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 1:1-2:70"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 1:18-2:5"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 27:7-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:22-23"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 3:1-4:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 2:6-3:4"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 28:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:24-25"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 4:24-6:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 3:5-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 29:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:26-27"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 7:1-8:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 4:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 30:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 20:28-30"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 8:21-9:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 5:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:1-2"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezra 10:1-44"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 6:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:9-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:3"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 1:1-3:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 7:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 31:19-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:4"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 3:15-5:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 7:25-40"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 32:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:5-7"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 5:14-7:73"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 8:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 33:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:8-10"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 7:73-9:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 9:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 33:12-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:11-12"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 9:22-10:39"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 9:19-10:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 34:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:13"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 11:1-12:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 10:14-33"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 34:11-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:14-16"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nehemiah 12:27-13:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 11:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 35:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:17-18"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Esther 1:1-3:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 11:17-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 35:17-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:19-20"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Esther 4:1-7:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 12:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 36:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:21-22"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Esther 8:1-10:3"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 12:27-13:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:23-24"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 1:1-3:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 14:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:12-29"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:25-26"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 4:1-7:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 14:18-40"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37:30-40"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:27"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 8:1-11:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 15:1-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 38:1-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:28-29"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 12:1-15:35"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 15:29-58"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 39:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 21:30-31"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 16:1-19:29"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Corinthians 16:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 40:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:1"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 20:1-22:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 1:1-11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 40:11-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:2-4"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 23:1-27:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 1:12-2:11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 41:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:5-6"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 28:1-30:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 2:12-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 42:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:7"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 31:1-33:33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 3:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 43:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:8-9"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 34:1-36:33"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 4:1-12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 44:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:10-12"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 37:1-39:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 4:13-5:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 44:9-26"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:13"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Job 40:1-42:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 5:11-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 45:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:14"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ecclesiastes 1:1-3:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 6:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 46:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:15"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ecclesiastes 4:1-6:12"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 6:14-7:7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 47:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:16"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ecclesiastes 7:1-9:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 7:8-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 48:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:17-19"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ecclesiastes 10:1-12:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 8:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 49:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:20-21"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Song of Solomon 1:1-4:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 8:16-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 50:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:22-23"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Song of Solomon 5:1-8:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 9:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 51:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:24-25"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 1:1-2:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 10:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 52:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:26-27"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 3:1-5:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 11:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 53:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22:28-29"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 6:1-7:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 11:16-33"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 54:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:1-3"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 8:1-9:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 12:1-10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 55:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:4-5"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 10:1-11:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 12:11-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 56:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:6-8"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 12:1-14:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Corinthians 13:1-14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 57:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:9-11"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 15:1-18:7"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 1:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 58:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:12"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 19:1-21:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 2:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 59:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:13-14"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 22:1-24:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 2:17-3:9"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 60:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:15-16"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 25:1-28:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 3:10-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 61:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:17-18"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 28:14-30:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 3:23-4:31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 62:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:19-21"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 30:12-33:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 5:1-12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 63:1-11"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:22"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 33:10-36:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 5:13-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 64:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:23"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 37:1-38:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Galatians 6:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 65:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:24"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 39:1-41:16"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 1:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 66:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:25-28"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 41:17-43:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 2:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 67:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 23:29-35"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 43:14-45:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 3:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 68:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:1-2"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 45:11-48:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 4:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 68:19-35"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:3-4"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 48:12-50:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 4:17-32"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 69:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:5-6"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 51:1-53:12"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 5:1-33"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 69:19-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:7"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 54:1-57:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Ephesians 6:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 70:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:8"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 57:15-59:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philippians 1:1-26"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 71:1-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:9-10"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 60:1-62:5"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philippians 1:27-2:18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 72:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:11-12"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 62:6-65:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philippians 2:19-3:3"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 73:1-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:13-14"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Isaiah 66:1-24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philippians 3:4-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 74:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:15-16"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 1:1-2:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philippians 4:1-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 75:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:17-20"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 2:31-4:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Colossians 1:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 76:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:21-22"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 4:19-6:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Colossians 1:18-2:7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 77:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:23-25"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 6:16-8:7"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Colossians 2:8-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:1-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:26"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 8:8-9:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Colossians 3:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:32-55"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:27"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 10:1-11:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Colossians 3:18-4:18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 78:56-72"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:28-29"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 12:1-14:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Thessalonians 1:1-2:8"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 79:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 24:30-34"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 14:11-16:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Thessalonians 2:9-3:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 80:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:1-5"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 16:16-18:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Thessalonians 4:1-5:3"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 81:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:6-8"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 19:1-21:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Thessalonians 5:4-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 82:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:9-10"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 22:1-23:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Thessalonians 1:1-12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 83:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:11-14"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 23:21-25:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Thessalonians 2:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 84:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:15"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 26:1-27:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Thessalonians 3:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 85:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:16"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 28:1-29:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 1:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 86:1-17"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:17"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 30:1-31:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 2:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 87:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:18-19"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 31:27-32:44"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 3:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 88:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:20-22"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 33:1-34:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 4:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:23-24"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 35:1-36:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 5:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:14-37"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:25-27"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 37:1-38:28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Timothy 6:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89:38-52"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25:28"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 39:1-41:18"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Timothy 1:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 90:1-91:16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:1-2"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 42:1-44:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Timothy 2:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 92:1-93"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:3-5"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 44:24-47:7"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Timothy 2:22-3:17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 94:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:6-8"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 48:1-49:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Timothy 4:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 95:1-96:13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:9-12"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 49:23-50:46"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Titus 1:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 97:1-98:9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:13-16"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 51:1-53"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Titus 2:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 99:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:17"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jeremiah 51:54-52:34"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Titus 3:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 100:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:18-19"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Lamentations 1:1-2:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Philemon 1:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 101:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:20"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Lamentations 3:1-66"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 1:1-14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 102:1-28"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:21-22"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Lamentations 4:1-5:22"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 2:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 103:1-22"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:23"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 1:1-3:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 3:1-19"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 104:1-23"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:24-26"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 3:16-6:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 4:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 104:24-35"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:27"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 7:1-9:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 5:1-14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 26:28"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 10:1-11:25"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 6:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:16-36"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:1-2"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 12:1-14:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 7:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 105:37-45"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:3"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 14:12-16:41"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 7:18-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:4-6"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 16:42-17:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 8:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:13-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:7-9"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 18:1-19:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 9:1-10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106:32-48"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:10"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 20:1-49"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 9:11-28"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 107:1-43"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:11"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 21:1-22:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 10:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 108:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:12"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 23:1-49"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 10:18-39"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 109:1-31"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:13"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 24:1-26:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 11:1-16"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 110:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:14"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 27:1-28:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 11:17-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 111:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:15-16"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 29:1-30:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 11:32-12:13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 112:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:17"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 31:1-32:32"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 12:14-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 113:1-114:8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:18-20"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 33:1-34:31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Hebrews 13:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 115:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:21-22"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 35:1-36:38"
+        },
+        {
+          "label": "New Testament",
+          "ref": "James 1:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 116:1-19"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27:23-27"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 37:1-38:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "James 1:19-2:17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 117:1-2"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:1"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 39:1-40:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "James 2:18-3:18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 118:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:2"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 40:28-41:26"
+        },
+        {
+          "label": "New Testament",
+          "ref": "James 4:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 118:19-29"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:3-5"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 42:1-43:27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "James 5:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:1-16"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:6-7"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 44:1-45:12"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Peter 1:1-12"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:17-32"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:8-10"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 45:13-46:24"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Peter 1:13-2:10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:33-48"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:11"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Ezekiel 47:1-48:35"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Peter 2:11-3:7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:49-64"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:12-13"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 1:1-2:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Peter 3:8-4:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:65-80"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:14"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 2:24-3:30"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 Peter 4:7-5:14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:81-96"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:15-16"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 4:1-37"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Peter 1:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:97-112"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:17-18"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 5:1-31"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Peter 2:1-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:113-128"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:19-20"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 6:1-28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 Peter 3:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:129-152"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:21-22"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 7:1-28"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 1:1-10"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:153-176"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:23-24"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 8:1-27"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 2:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 120:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:25-26"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 9:1-11:1"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 2:18-3:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 121:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 28:27-28"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 11:2-35"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 3:7-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 122:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:1"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Daniel 11:36-12:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 4:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 123:1-4"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:2-4"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Hosea 1:1-3:5"
+        },
+        {
+          "label": "New Testament",
+          "ref": "1 John 5:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 124:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:5-8"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Hosea 4:1-5:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "2 John 1:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 125:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:9-11"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Hosea 6:1-9:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "3 John 1:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 126:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:12-14"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Hosea 10:1-14:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Jude 1:1-25"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 127:1-5"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:15-17"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Joel 1:1-3:21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 1:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 128:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:18"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Amos 1:1-3:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 2:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 129:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:19-20"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Amos 4:1-6:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 2:18-3:6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 130:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:21-22"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Amos 7:1-9:15"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 3:7-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 131:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:23"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Obadiah 1:1-21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 4:1-11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 132:1-18"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:24-25"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Jonah 1:1-4:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 5:1-14"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 133:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 29:26-27"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Micah 1:1-4:13"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 6:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 134:1-3"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:1-4"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Micah 5:1-7:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 7:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 135:1-21"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:5-6"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Nahum 1:1-3:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 8:1-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 136:1-26"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:7-9"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Habakkuk 1:1-3:19"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 9:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 137:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:10"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zephaniah 1:1-3:20"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 10:1-11"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 138:1-8"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:11-14"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Haggai 1:1-2:23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 11:1-19"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 139:1-24"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:15-16"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 1:1-21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 12:1-17"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 140:1-13"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:17"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 2:1-3:10"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 13:1-13:18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 141:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:18-20"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 4:1-5:11"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 14:1-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 142:1-7"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:21-23"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 6:1-7:14"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 15:1-8"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 143:1-12"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:24-28"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 8:1-23"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 16:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 144:1-15"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:29-31"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 9:1-17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 17:1-18"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 145:1-21"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:32"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 10:1-11:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 18:1-24"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 146:1-10"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30:33"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 12:1-13:9"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 19:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 147:1-20"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 31:1-7"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Zechariah 14:1-21"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 20:1-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 148:1-14"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 31:8-9"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Malachi 1:1-2:17"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 21:1-27"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 149:1-9"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 31:10-24"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Old Testament",
+          "ref": "Malachi 3:1-4:6"
+        },
+        {
+          "label": "New Testament",
+          "ref": "Revelation 22:1-21"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 150:1-6"
+        },
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 31:25-31"
+        }
+      ]
+    }
+  ]
+}
