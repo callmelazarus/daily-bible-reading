@@ -1,0 +1,52 @@
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import handler from '../api/passage.js';
+
+function run(query) {
+  const res = { headers: {}, statusCode: 0, body: null };
+  res.status = (c) => ((res.statusCode = c), res);
+  res.json = (b) => ((res.body = b), res);
+  res.setHeader = (k, v) => (res.headers[k] = v);
+  return Promise.resolve(handler({ query }, res)).then(() => res);
+}
+
+beforeEach(() => { process.env.ESV_API_KEY = 'test-key'; vi.stubGlobal('fetch', vi.fn()); });
+afterEach(() => { vi.unstubAllGlobals(); delete process.env.ESV_API_KEY; });
+
+describe('/api/passage', () => {
+  it('400 for missing q, no ESV call', async () => {
+    const res = await run({});
+    expect(res.statusCode).toBe(400);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it('400 for an unlisted ref, no ESV call', async () => {
+    const res = await run({ q: 'Revelation 99:1' });
+    expect(res.statusCode).toBe(400);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it('500 when the key is unset, no ESV call', async () => {
+    delete process.env.ESV_API_KEY;
+    const res = await run({ q: 'Psalm 23:1-6' });
+    expect(res.statusCode).toBe(500);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it('503 when ESV returns 429', async () => {
+    fetch.mockResolvedValue({ ok: false, status: 429 });
+    expect((await run({ q: 'Psalm 23:1-6' })).statusCode).toBe(503);
+  });
+  it('503 when fetch rejects', async () => {
+    fetch.mockRejectedValue(new Error('net'));
+    expect((await run({ q: 'Psalm 23:1-6' })).statusCode).toBe(503);
+  });
+  it('200 with html, notice, cache header and token auth', async () => {
+    fetch.mockResolvedValue({ ok: true, status: 200, json: async () => ({ passages: ['<p>hi</p>'] }) });
+    const res = await run({ q: 'Psalm 23:1-6' });
+    expect(res.statusCode).toBe(200);
+    expect(res.body).toEqual({
+      ref: 'Psalm 23:1-6',
+      html: '<p>hi</p>',
+      copyright: 'Scripture quotations are from the ESV® Bible, © 2001 by Crossway. Used by permission.',
+    });
+    expect(res.headers['Cache-Control']).toBe('public, s-maxage=3600, stale-while-revalidate=600');
+    expect(fetch.mock.calls[0][1].headers.Authorization).toBe('Token test-key');
+  });
+});
