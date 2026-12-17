@@ -88,6 +88,56 @@ describe('createApp', () => {
     expect(btn.classList.contains('is-today')).toBe(true);
   });
 
+  describe('text size', () => {
+    const scale = () => root.querySelector('.read').style.getPropertyValue('--scale');
+    const click = (sel) => root.querySelector(sel).click();
+
+    it('puts minus and plus just before the translation dropdown, starting at normal size', () => {
+      createApp(root, { fetchPassage: async (r) => ok(r) });
+      const tools = root.querySelector('.tools');
+      expect([...tools.children].map((e) => e.className || e.tagName)).toEqual(['size-down', 'size-up', 'SELECT']);
+      expect(scale()).toBe('1');
+    });
+
+    it('plus enlarges and minus shrinks, and the choice is remembered', () => {
+      createApp(root, { fetchPassage: async (r) => ok(r) });
+      click('.size-up');
+      expect(+scale()).toBeGreaterThan(1);
+      const bigger = scale();
+      expect(localStorage.getItem('textScale')).toBe(bigger);
+      click('.size-down'); click('.size-down');
+      expect(+scale()).toBeLessThan(1);
+      createApp(root, { fetchPassage: async (r) => ok(r) });
+      expect(scale()).toBe(localStorage.getItem('textScale'));
+    });
+
+    it('stops at the smallest and largest sizes by disabling the button', () => {
+      createApp(root, { fetchPassage: async (r) => ok(r) });
+      for (let i = 0; i < 20; i++) click('.size-up');
+      expect(root.querySelector('.size-up').disabled).toBe(true);
+      const max = scale();
+      click('.size-up');
+      expect(scale()).toBe(max);
+      for (let i = 0; i < 20; i++) click('.size-down');
+      expect(root.querySelector('.size-down').disabled).toBe(true);
+      expect(root.querySelector('.size-up').disabled).toBe(false);
+    });
+
+    it('ignores a bad remembered value', () => {
+      localStorage.setItem('textScale', 'banana');
+      createApp(root, { fetchPassage: async (r) => ok(r) });
+      expect(scale()).toBe('1');
+    });
+
+    it('does not refetch the passage', async () => {
+      const fetchPassage = vi.fn(async (r) => ok(r));
+      createApp(root, { fetchPassage });
+      await tick();
+      click('.size-up');
+      expect(fetchPassage).toHaveBeenCalledTimes(1);
+    });
+  });
+
   it('ignores an empty date picker value', async () => {
     createApp(root, { fetchPassage: async (r) => ok(r) });
     await tick();

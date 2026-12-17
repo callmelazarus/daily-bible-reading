@@ -4,6 +4,7 @@ import { shiftDay, toIso, fromIso } from './dates.js';
 import { fetchPassage as defaultFetch } from './api.js';
 import { TRANSLATIONS, DEFAULT_TRANSLATION } from '../lib/bible.js';
 
+const SCALES = [0.85, 1, 1.15, 1.3, 1.5, 1.75];
 const SHORT = ['OT', 'NT', 'Psalm', 'Proverbs'];
 
 export function createApp(root, deps = {}) {
@@ -11,6 +12,8 @@ export function createApp(root, deps = {}) {
   const plan = plans[0];
   const saved = localStorage.getItem('translation');
   let translation = saved in TRANSLATIONS ? saved : DEFAULT_TRANSLATION;
+  const storedScale = SCALES.indexOf(Number(localStorage.getItem('textScale')));
+  let scaleIdx = storedScale === -1 ? SCALES.indexOf(1) : storedScale;
   let day = new Date();
   let tab = 0;
   let controller = null;
@@ -19,7 +22,10 @@ export function createApp(root, deps = {}) {
   root.innerHTML = `<div class="wrap">
     <div class="top">
       <select aria-label="Plan"><option>${plan.name}</option><option disabled>Chronological (soon)</option><option disabled>M'Cheyne (soon)</option></select>
-      <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
+      <div class="tools">
+        <button class="size-down" aria-label="Smaller text">−</button><button class="size-up" aria-label="Larger text">+</button>
+        <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
+      </div>
     </div>
     <div class="date"><h1></h1>
       <div class="nav"><button class="prev">‹ Prev</button><input type="date" aria-label="Pick a date"><button class="today">Today</button><button class="next">Next ›</button></div>
@@ -30,6 +36,20 @@ export function createApp(root, deps = {}) {
   </div>`;
   const $ = (s) => root.querySelector(s);
   $('select[aria-label=Translation]').value = translation;
+
+  function applyScale() {
+    $('.read').style.setProperty('--scale', String(SCALES[scaleIdx]));
+    $('.size-down').disabled = scaleIdx === 0;
+    $('.size-up').disabled = scaleIdx === SCALES.length - 1;
+  }
+  const bump = (n) => {
+    scaleIdx = Math.min(SCALES.length - 1, Math.max(0, scaleIdx + n));
+    localStorage.setItem('textScale', String(SCALES[scaleIdx]));
+    applyScale();
+  };
+  $('.size-down').onclick = () => bump(-1);
+  $('.size-up').onclick = () => bump(1);
+  applyScale();
 
   function renderHeader() {
     const readings = getReadings(plan, day);
