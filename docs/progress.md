@@ -12,6 +12,7 @@ Last updated: 2026-12-16
 - Polished the header: removed the small Today/year text, adjusted spacing around the date and buttons, added a subtle Today-button highlight.
 - Talked through ways to protect the 5,000 calls/month quota. The owner added a per-visitor rate limit in the Vercel Firewall. A longer cache is still open.
 - Everything is committed and pushed on `feature/app`.
+- Added `docs/stretch-goals.md` with three ideas: more reading plans, a daily verse display, and a verse memorization feature.
 - Added a sword emoji (🗡️) favicon, and a `CLAUDE.md` asking that this progress doc be updated whenever work is done. The owner also added the deployed site link to the README (https://daily-bible-reading-5solas.vercel.app/). `feature/app` is the default branch on GitHub; there is no `main` there.
 
 ## Status
@@ -46,6 +47,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Merge:** `feature/app` has not been merged to `main`.
 
 ## Ideas for later
+- See `docs/stretch-goals.md` for the planned stretch goals.
 - Other reading plans (the plan format is already data-driven).
 - Other translations (add an id to `TRANSLATIONS` in `lib/bible.js`).
 - Refresh the page when the app is reopened on a new day.
