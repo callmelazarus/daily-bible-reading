@@ -78,6 +78,16 @@ describe('createApp', () => {
     spy.mockRestore();
   });
 
+  it('highlights the Today button only when viewing today', async () => {
+    const app = createApp(root, { fetchPassage: async (r) => ok(r) });
+    const btn = root.querySelector('.today');
+    expect(btn.classList.contains('is-today')).toBe(true);
+    app.selectDay(new Date(2020, 0, 1));
+    expect(btn.classList.contains('is-today')).toBe(false);
+    btn.click();
+    expect(btn.classList.contains('is-today')).toBe(true);
+  });
+
   it('ignores an empty date picker value', async () => {
     createApp(root, { fetchPassage: async (r) => ok(r) });
     await tick();

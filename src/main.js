@@ -21,7 +21,7 @@ export function createApp(root, deps = {}) {
       <select aria-label="Plan"><option>${plan.name}</option><option disabled>Chronological (soon)</option><option disabled>M'Cheyne (soon)</option></select>
       <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
     </div>
-    <div class="date"><h1></h1><small></small>
+    <div class="date"><h1></h1>
       <div class="nav"><button class="prev">‹ Prev</button><input type="date" aria-label="Pick a date"><button class="today">Today</button><button class="next">Next ›</button></div>
     </div>
     <div class="tabs"></div>
@@ -34,8 +34,8 @@ export function createApp(root, deps = {}) {
   function renderHeader() {
     const readings = getReadings(plan, day);
     $('h1').textContent = day.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
-    $('small').textContent = toIso(day) === toIso(new Date()) ? 'Today' : String(day.getFullYear());
     $('input[type=date]').value = toIso(day);
+    $('.today').classList.toggle('is-today', toIso(day) === toIso(new Date()));
     $('.tabs').innerHTML = readings.map((r, i) =>
       `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${SHORT[i]}</div><div class="k">${r.label}</div><div class="r">${r.ref}</div></button>`).join('');
     $('.read h2').textContent = readings[tab].ref;

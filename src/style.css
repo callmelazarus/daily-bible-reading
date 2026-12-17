@@ -2,12 +2,13 @@
 @media(prefers-color-scheme:dark){:root{--bg:#1b1815;--card:#26221e;--ink:#efe8df;--mute:#a09488;--line:#3a342e;--accent:#e0a37c;--accent-soft:#3a2d24}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,sans-serif}
 .wrap{max-width:840px;margin:0 auto;padding:16px}
-.top{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.top{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:20px}
 select,button,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
 button{cursor:pointer}button:hover{border-color:var(--accent)}
-.date{text-align:center;margin:8px 0 16px}
-.date h1{margin:0;font:600 26px Georgia,serif}.date small{color:var(--mute)}
-.nav{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:10px;flex-wrap:wrap}
+.today.is-today{color:var(--accent)}
+.date{text-align:center;margin:16px 0 16px}
+.date h1{margin:0;font:600 26px Georgia,serif}
+.nav{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:14px;flex-wrap:wrap}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
 .tab .s{display:none}
 .tab{text-align:left;padding:10px;border-radius:10px;position:relative}
