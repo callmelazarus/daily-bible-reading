@@ -1,0 +1,49 @@
+# Progress
+
+Last updated: 2026-12-16
+
+## Log
+
+### 2026-12-16 — First build, ESV to API.Bible switch, polish
+- Read the One Year Bible PDF and generated `plans/one-year-bible.json` (365 days, 4 readings each).
+- Built a clickable mockup, then iterated on it with the owner: removed "mark as read" and prev/next reading buttons, added sticky reading tabs and a phone/desktop responsive layout.
+- Wrote the design doc and implementation plan, then built the app: dates and plan lookup, the passage function, the UI, install-to-phone support. A whole-branch review found two Important issues (quota abuse through extra query params, and no scroll-to-top when switching); both were fixed with tests.
+- Switched from the ESV API to API.Bible (NIV default, NLT) after the ESV API did not work out. Added the translation dropdown, reference-to-passage-id conversion, per-passage copyright footer and a local dev server that serves `/api/passage`. Verified live against API.Bible for both translations.
+- Polished the header: removed the small Today/year text, adjusted spacing around the date and buttons, added a subtle Today-button highlight.
+- Talked through ways to protect the 5,000 calls/month quota. The owner added a per-visitor rate limit in the Vercel Firewall. A longer cache is still open.
+- Everything is committed and pushed on `feature/app`.
+
+## Status
+Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `main`). Runs locally with `npm run dev`. Deployed to Vercel with `API_BIBLE_KEY` set.
+
+## Done
+- **Plan data:** `plans/one-year-bible.json`, all 365 days parsed from the One Year Bible PDF (4 readings per day).
+- **UI:** responsive page ported from the mockup. Date, Prev/Next, date picker, Today button, four reading tabs (sticky), dark mode, phone and desktop layouts. Today button text is tinted when viewing today.
+- **Translations:** NIV (default) and NLT through API.Bible, chosen from the header dropdown and remembered per device. Footer shows the copyright notice API.Bible returns for each passage.
+- **Passage function:** `/api/passage` takes `q` (reference) and `t` (translation). It only accepts references from the plan, in canonical form, with no other query params. The key stays server-side (`API_BIBLE_KEY`).
+- **Install to phone:** web manifest, icons and a service worker that caches the app shell only, never passage text.
+- **Local dev:** `npm run dev` also serves `/api/passage` (reads `.env.local`).
+- **Tests:** 47 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
+- **Review:** whole-branch review done; the two Important findings (quota abuse via query params, scroll to top on switch) were fixed.
+- **Abuse protection:** per-visitor rate limit added by the owner on `/api/passage` in the Vercel Firewall (2026-12-16). The exact limit and action are set in the Vercel dashboard and are not recorded here.
+
+## Decisions
+- ESV dropped: the ESV API did not work out for this project (reason given by the owner: it did not allow use by an app built with AI), and API.Bible does not carry the ESV. Switched to NIV and NLT. See README.
+- No accounts, progress tracking or "mark as read".
+- Feb 29 shows Feb 28's readings (the plan has 365 days).
+
+## Open items
+- **Cache length:** responses use a 1-hour CDN cache. Raising it (and adding a browser cache) would further limit API calls, but the NIV/NLT terms on caching have not been checked.
+- **Monthly quota:** 5,000 API.Bible calls a month. Normal one-person use is a few hundred. Usage should be watched in the API.Bible dashboard.
+- **Long passages:** only a handful of the longest readings were tested against API.Bible; the full set has not been.
+- **Vercel deploy:** whether the function bundles the plan JSON correctly on Vercel has not been confirmed end to end.
+- **Phone check:** the layout, poetry and heading styles have not been checked on a real phone.
+- **Truncation notice:** no message is shown if a passage is returned shortened, and a blank API response shows as an empty page.
+- **Leftover:** the design doc and plan still mention the ESV in places; the design doc has a revision note at the top.
+- **Sharing:** the reading plan is © Tyndale House Publishers, used by permission, so the app is for personal use unless permission is obtained.
+- **Merge:** `feature/app` has not been merged to `main`.
+
+## Ideas for later
+- Other reading plans (the plan format is already data-driven).
+- Other translations (add an id to `TRANSLATIONS` in `lib/bible.js`).
+- Refresh the page when the app is reopened on a new day.
