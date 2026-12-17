@@ -3,9 +3,9 @@ import { createApp } from '../src/main.js';
 import { plans, getReadings } from '../src/plans.js';
 
 const plan = plans[0];
-const ok = (ref) => ({ ref, html: `<p>text of ${ref}</p>`, copyright: 'c' });
+const ok = (ref) => ({ ref, html: `<p>text of ${ref}</p>`, copyright: 'Passage copyright text' });
 let root;
-beforeEach(() => { document.body.innerHTML = '<div id="root"></div>'; root = document.getElementById('root'); });
+beforeEach(() => { localStorage.clear(); document.body.innerHTML = '<div id="root"></div>'; root = document.getElementById('root'); });
 const tick = () => new Promise((r) => setTimeout(r, 0));
 const deferred = () => { let resolve, reject; const p = new Promise((a, b) => { resolve = a; reject = b; }); return { p, resolve, reject }; };
 
@@ -54,7 +54,7 @@ describe('createApp', () => {
     const d = [deferred(), deferred(), deferred()];
     const signals = [];
     let i = 0;
-    const fetchPassage = vi.fn((ref, signal) => { signals.push(signal); return d[i++].p; });
+    const fetchPassage = vi.fn((ref, tr, signal) => { signals.push(signal); return d[i++].p; });
     const app = createApp(root, { fetchPassage });
     app.selectTab(1);
     app.selectTab(2);
@@ -88,10 +88,45 @@ describe('createApp', () => {
     expect(root.querySelector('h1').textContent).toBe(before);
   });
 
-  it('footer has the ESV notice, esv.org link and plan credit', async () => {
+  it('defaults to NIV and offers only NIV and NLT', async () => {
+    const fetchPassage = vi.fn(async (ref) => ok(ref));
+    createApp(root, { fetchPassage });
+    await tick();
+    const sel = root.querySelector('select[aria-label=Translation]');
+    expect([...sel.options].map((o) => o.value)).toEqual(['niv', 'nlt']);
+    expect(sel.value).toBe('niv');
+    expect(fetchPassage.mock.calls[0][1]).toBe('niv');
+  });
+
+  it('switching translation refetches the same reading, aborts the old request and remembers the choice', async () => {
+    const signals = [];
+    const fetchPassage = vi.fn((ref, tr, signal) => { signals.push(signal); return new Promise(() => {}); });
+    createApp(root, { fetchPassage });
+    const sel = root.querySelector('select[aria-label=Translation]');
+    sel.value = 'nlt';
+    sel.dispatchEvent(new Event('change'));
+    expect(signals[0].aborted).toBe(true);
+    expect(fetchPassage.mock.calls[1][0]).toBe(fetchPassage.mock.calls[0][0]);
+    expect(fetchPassage.mock.calls[1][1]).toBe('nlt');
+    expect(localStorage.getItem('translation')).toBe('nlt');
+  });
+
+  it('starts on the remembered translation, ignoring unknown values', async () => {
+    localStorage.setItem('translation', 'nlt');
+    const f1 = vi.fn(async (r) => ok(r));
+    createApp(root, { fetchPassage: f1 });
+    expect(f1.mock.calls[0][1]).toBe('nlt');
+    localStorage.setItem('translation', 'esv');
+    const f2 = vi.fn(async (r) => ok(r));
+    createApp(root, { fetchPassage: f2 });
+    expect(f2.mock.calls[0][1]).toBe('niv');
+  });
+
+  it('footer shows the copyright returned with the passage and the plan credit', async () => {
     createApp(root, { fetchPassage: async (r) => ok(r) });
-    expect(root.querySelector('.cr').textContent).toContain('Scripture quotations are from the ESV® Bible');
-    expect(root.querySelector('.cr a[href="https://www.esv.org"]')).not.toBeNull();
+    await tick();
+    expect(root.querySelector('.cr').textContent).toContain('Passage copyright text');
     expect(root.querySelector('.cr').textContent).toContain('Tyndale House');
+    expect(root.querySelector('.cr').textContent).not.toContain('ESV');
   });
 });

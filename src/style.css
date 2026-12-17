@@ -21,9 +21,13 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .cr{color:var(--mute);font-size:11px;margin-top:18px;text-align:center}
 @media(max-width:600px){.wrap{padding:12px}.tabs{gap:6px}.tab{padding:8px 4px;text-align:center}.tab .k{display:none}.tab .s{display:block;font-weight:600;font-size:14px}.tab .r{display:none}.read{padding:16px}.read p{font-size:17px}}
 @media(min-width:900px){.read{padding:32px 44px}.read p{font-size:19px}}
-.read .verse-num,.read .chapter-num{color:var(--accent);font:600 11px sans-serif;vertical-align:super;margin-right:3px}
-.read h3{font:600 16px sans-serif;color:var(--mute);margin:20px 0 6px}
-.read .line{display:block}.read .indent{display:inline-block;width:1.5em}.read .block-indent{margin-left:1.2em}
+.read .v{color:var(--accent);font:600 11px sans-serif;vertical-align:super;margin-right:3px}
+.read .cl{font:600 15px sans-serif;color:var(--mute);margin:22px 0 4px;text-transform:uppercase;letter-spacing:.05em}
+.read .s1,.read .s2,.read .ms1{font:600 16px sans-serif;color:var(--mute);margin:20px 0 6px}
+.read .d{font-style:italic;color:var(--mute)}
+.read .nd{font-variant:small-caps}
+.read .q1,.read .q2,.read .q3{margin:0 0 2px 1.2em;text-indent:-1.2em;padding-left:1.2em}
+.read .q2{padding-left:2.4em}.read .q3{padding-left:3.6em}
+.read .li1,.read .li2,.read .m{margin-left:0}
 .read .passage{min-height:8em}.err{color:var(--mute)}.err .retry{margin-left:8px}
-.cr a{color:inherit}
 

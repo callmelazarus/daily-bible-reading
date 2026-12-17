@@ -1,21 +1,27 @@
 # Daily Bible Reading
 
-Shows the four daily readings of The One Year® Bible Reading Plan in the ESV, with day navigation.
-Static Vite page + one Vercel function (`/api/passage`) that holds the ESV API key.
+Shows the four daily readings of The One Year® Bible Reading Plan, in the NIV (default) or NLT, with day navigation.
+Static Vite page + one Vercel function (`/api/passage`) that holds the API.Bible key.
+
+## Bible text: API.Bible
+All passage text comes from [API.Bible](https://scripture.api.bible/), which provides the NIV and NLT used here.
+
+**Why not the ESV?** The ESV API was the first choice, but it didn't work out for this project: it didn't allow use by an app built with AI. API.Bible does not carry the ESV, so the app uses the NIV and NLT instead.
 
 ## Setup
-1. Get an ESV API key at https://api.esv.org/ (free for non-commercial use).
-2. Local: put `ESV_API_KEY=...` in `.env.local`, then `npx vercel dev`.
-3. Deploy: in Vercel, Project → Settings → Environment Variables, add `ESV_API_KEY`; then `npx vercel` (preview) and `npx vercel --prod`.
+1. Get an API key at https://scripture.api.bible/ (the account must have the NIV and NLT).
+2. Local: put `API_BIBLE_KEY=...` in `.env.local` (git-ignored), then `npm run dev` (serves the page and `/api/passage`).
+3. Deploy: in Vercel, Project → Settings → Environment Variables, add `API_BIBLE_KEY`; then `npx vercel` (preview) and `npx vercel --prod`.
 4. On a phone, open the URL and choose "Add to Home Screen".
 
 ## Commands
-`npm test` · `npm run build` · `npm run dev` (UI only; `/api` needs `vercel dev`)
+`npm test` · `npm run build` · `npm run dev` · `node --env-file=.env.local scripts/list-bibles.js` (lists the Bibles your key can use)
 
-## Adding a plan
-Add a JSON file in `plans/` (same shape as `one-year-bible.json`) and register it in `src/plans.js`.
+## Adding a plan or translation
+- Plan: add a JSON file in `plans/` (same shape as `one-year-bible.json`) and register it in `src/plans.js`.
+- Translation: add its API.Bible id to `TRANSLATIONS` in `lib/bible.js`.
 
 ## Known limits
-- Passage text is never cached by the service worker (ESV storage terms); `/api/passage` sends a 1-hour CDN cache header only.
+- Passage text is never cached by the service worker; `/api/passage` sends a 1-hour CDN cache header. Check the NIV/NLT license terms before relying on that.
 - The plan is © Tyndale House Publishers, used by permission; this app is for personal use.
-- **Passage length check not yet run.** `ESV_API_KEY=... node scripts/check-passage-lengths.js` (about 12 minutes, 730 requests) verifies no Old/New Testament passage is truncated by the ESV API. Run it once after getting your key and note the result here.
+- The copyright notice shown in the footer is the one API.Bible returns with each passage.

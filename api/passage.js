@@ -1,20 +1,28 @@
-import { COPYRIGHT, buildEsvUrl, isAllowedRef, normalizeRef } from '../lib/esv.js';
+import {
+  DEFAULT_TRANSLATION, TRANSLATIONS, buildPassageUrl, isAllowedRef, normalizeRef, toPassageId,
+} from '../lib/bible.js';
+
+const UNAVAILABLE = 'The Bible service is unavailable. Try again shortly.';
 
 export default async function handler(req, res) {
-  const q = req.query?.q;
-  const onlyQ = Object.keys(req.query || {}).every((k) => k === 'q');
-  if (!onlyQ || !isAllowedRef(q) || q !== normalizeRef(q)) return res.status(400).json({ error: 'Unknown passage' });
-  const key = process.env.ESV_API_KEY;
+  const query = req.query || {};
+  const q = query.q;
+  const t = query.t ?? DEFAULT_TRANSLATION;
+  const onlyKnownParams = Object.keys(query).every((k) => k === 'q' || k === 't');
+  const translation = typeof t === 'string' ? TRANSLATIONS[t] : undefined;
+  if (!onlyKnownParams || !translation || !isAllowedRef(q) || q !== normalizeRef(q)) {
+    return res.status(400).json({ error: 'Unknown passage' });
+  }
+  const key = process.env.API_BIBLE_KEY;
   if (!key) return res.status(500).json({ error: 'Server is not configured' });
 
-  const ref = normalizeRef(q);
   try {
-    const r = await fetch(buildEsvUrl(ref), { headers: { Authorization: `Token ${key}` } });
-    if (!r.ok) return res.status(503).json({ error: 'The ESV service is unavailable. Try again shortly.' });
-    const data = await r.json();
+    const r = await fetch(buildPassageUrl(translation.bibleId, toPassageId(q)), { headers: { 'api-key': key } });
+    if (!r.ok) return res.status(503).json({ error: UNAVAILABLE });
+    const { data } = await r.json();
     res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=600');
-    return res.status(200).json({ ref, html: data.passages?.[0] ?? '', copyright: COPYRIGHT });
+    return res.status(200).json({ ref: q, translation: t, html: data?.content ?? '', copyright: data?.copyright ?? '' });
   } catch {
-    return res.status(503).json({ error: 'The ESV service is unavailable. Try again shortly.' });
+    return res.status(503).json({ error: UNAVAILABLE });
   }
 }

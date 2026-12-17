@@ -1,5 +1,7 @@
 # Daily Bible Reading — Design
 
+> **Revision (2026-12-16):** The ESV API was dropped in favor of API.Bible, because the ESV is not available there and the ESV API was giving the reader trouble. Translations are now **NIV (default)** and **NLT**, chosen from the header dropdown and remembered on the device. Wherever this document says "ESV" or `ESV_API_KEY`, read "NIV/NLT" and `API_BIBLE_KEY`. The function calls `https://rest.api.bible/v1/bibles/{bibleId}/passages/{passageId}` with an `api-key` header; plan references are converted to passage IDs like `GEN.1.1-GEN.2.25`. The footer shows the copyright notice API.Bible returns with each passage. The ESV rate limits and verse caps below no longer apply; API.Bible's own limits do.
+
 ## Intent
 A web app that shows the Bible readings for a given day of a reading plan, in the ESV, and works well on phones and computers. It starts with The One Year® Bible Reading Plan and is built so other plans can be added later. For now it shows the current day's readings and lets the reader move to other days.
 

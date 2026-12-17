@@ -2,13 +2,15 @@ import './style.css';
 import { plans, getReadings } from './plans.js';
 import { shiftDay, toIso, fromIso } from './dates.js';
 import { fetchPassage as defaultFetch } from './api.js';
+import { TRANSLATIONS, DEFAULT_TRANSLATION } from '../lib/bible.js';
 
-const ESV_NOTICE = 'Scripture quotations are from the ESV® Bible, © 2001 by Crossway. Used by permission.';
 const SHORT = ['OT', 'NT', 'Psalm', 'Proverbs'];
 
 export function createApp(root, deps = {}) {
   const fetchPassage = deps.fetchPassage || defaultFetch;
   const plan = plans[0];
+  const saved = localStorage.getItem('translation');
+  let translation = saved in TRANSLATIONS ? saved : DEFAULT_TRANSLATION;
   let day = new Date();
   let tab = 0;
   let controller = null;
@@ -17,16 +19,17 @@ export function createApp(root, deps = {}) {
   root.innerHTML = `<div class="wrap">
     <div class="top">
       <select aria-label="Plan"><option>${plan.name}</option><option disabled>Chronological (soon)</option><option disabled>M'Cheyne (soon)</option></select>
-      <select aria-label="Translation"><option>ESV</option></select>
+      <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
     </div>
     <div class="date"><h1></h1><small></small>
       <div class="nav"><button class="prev">‹ Prev</button><input type="date" aria-label="Pick a date"><button class="today">Today</button><button class="next">Next ›</button></div>
     </div>
     <div class="tabs"></div>
-    <div class="read"><h2></h2><div class="tr">English Standard Version</div><div class="passage"></div></div>
-    <div class="cr">${ESV_NOTICE} · <a href="https://www.esv.org">esv.org</a><br>${plan.copyright}</div>
+    <div class="read"><h2></h2><div class="tr"></div><div class="passage"></div></div>
+    <div class="cr"><span class="pc"></span><br>${plan.copyright}</div>
   </div>`;
   const $ = (s) => root.querySelector(s);
+  $('select[aria-label=Translation]').value = translation;
 
   function renderHeader() {
     const readings = getReadings(plan, day);
@@ -36,6 +39,7 @@ export function createApp(root, deps = {}) {
     $('.tabs').innerHTML = readings.map((r, i) =>
       `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${SHORT[i]}</div><div class="k">${r.label}</div><div class="r">${r.ref}</div></button>`).join('');
     $('.read h2').textContent = readings[tab].ref;
+    $('.tr').textContent = TRANSLATIONS[translation].name;
     return readings[tab].ref;
   }
 
@@ -46,10 +50,12 @@ export function createApp(root, deps = {}) {
     const mine = ++seq;
     const box = $('.passage');
     box.innerHTML = '<p class="err">Loading…</p>';
+    $('.pc').textContent = '';
     try {
-      const data = await fetchPassage(ref, controller.signal);
+      const data = await fetchPassage(ref, translation, controller.signal);
       if (mine !== seq) return;
       box.innerHTML = data.html;
+      $('.pc').textContent = data.copyright;
     } catch (e) {
       if (mine !== seq) return;
       box.innerHTML = '';
@@ -69,6 +75,11 @@ export function createApp(root, deps = {}) {
   const selectDay = (d) => { day = d; tab = 0; toTop(); load(); };
   const selectTab = (i) => { tab = i; toTop(); load(); };
 
+  $('select[aria-label=Translation]').onchange = (e) => {
+    translation = e.target.value;
+    localStorage.setItem('translation', translation);
+    load();
+  };
   $('.prev').onclick = () => selectDay(shiftDay(day, -1));
   $('.next').onclick = () => selectDay(shiftDay(day, 1));
   $('.today').onclick = () => selectDay(new Date());
