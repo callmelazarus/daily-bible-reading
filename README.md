@@ -18,3 +18,4 @@ Add a JSON file in `plans/` (same shape as `one-year-bible.json`) and register i
 ## Known limits
 - Passage text is never cached by the service worker (ESV storage terms); `/api/passage` sends a 1-hour CDN cache header only.
 - The plan is © Tyndale House Publishers, used by permission; this app is for personal use.
+- **Passage length check not yet run.** `ESV_API_KEY=... node scripts/check-passage-lengths.js` (about 12 minutes, 730 requests) verifies no Old/New Testament passage is truncated by the ESV API. Run it once after getting your key and note the result here.
