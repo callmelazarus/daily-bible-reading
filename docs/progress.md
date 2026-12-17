@@ -13,6 +13,7 @@ Last updated: 2026-12-16
 - Talked through ways to protect the 5,000 calls/month quota. The owner added a per-visitor rate limit in the Vercel Firewall. A longer cache is still open.
 - Everything is committed and pushed on `feature/app`.
 - Added text size buttons (− and +) next to the translation dropdown. Six sizes from 85% to 175%, remembered per device; verse text, headings and verse numbers all scale. Not yet checked on a real phone.
+- Created `plans/chronological-bible-in-a-year.json` (365 days, 459 readings) from the Joni and Friends / Through the Bible chronological schedule PDF. Not yet registered in `src/plans.js`, so the app doesn't show it. Checked: 365 unique dates with correct month lengths, and every one of the Bible's 1,189 chapters appears. One PDF typo fixed (May 11: "2 Sam10" read as "2 Samuel 10"). The first PDF tried (Blue Letter Bible) was set aside; it has no dates.
 - Added `docs/stretch-goals.md` with three ideas: more reading plans, a daily verse display, and a verse memorization feature.
 - Added a sword emoji (🗡️) favicon, and a `CLAUDE.md` asking that this progress doc be updated whenever work is done. The owner also added the deployed site link to the README (https://daily-bible-reading-5solas.vercel.app/). `feature/app` is the default branch on GitHub; there is no `main` there.
 
@@ -47,6 +48,11 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Leftover:** the design doc and plan still mention the ESV in places; the design doc has a revision note at the top.
 - **Sharing:** the reading plan is © Tyndale House Publishers, used by permission, so the app is for personal use unless permission is obtained.
 - **Merge:** `feature/app` has not been merged to `main`.
+
+## Chronological plan: before it can be used
+- Readings are chapter-level ("Genesis 1-3"), lists ("Psalm 7, 27, 31"), or bare single-chapter books ("Obadiah", "Jude"), and a day can have 1 to 3 readings. The app currently only handles verse-level refs and always shows exactly four tabs, so passage conversion, the allow-list, tab labels and the plan picker all need work.
+- Luke 11 is read twice (Oct 13 and Oct 25 "Luke 10-11"); this is in the source PDF and was kept.
+- Source copyright is Back to the Bible; permission to use it in the app has not been checked.
 
 ## Ideas for later
 - See `docs/stretch-goals.md` for the planned stretch goals.

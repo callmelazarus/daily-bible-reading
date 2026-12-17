@@ -1,0 +1,4034 @@
+{
+  "id": "chronological-bible-in-a-year",
+  "name": "Chronological Bible-in-a-Year",
+  "source": "https://www.joniandfriends.org/wp-content/uploads/2019/06/Radio_Bible-Reading-Plan_01-19.pdf",
+  "copyright": "Chronological Bible-in-a-Year Reading Schedule, Joni and Friends Through the Bible. Copyright © Back to the Bible, backtothebible.org.",
+  "days": [
+    {
+      "month": 1,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 1-3"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 4-7"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 8-11"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 1-5"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 6-9"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 10-13"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 14-16"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 17-20"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 21-23"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 24-28"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 29-31"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 32-34"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 35-37"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 38-39"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Job",
+          "ref": "Job 40-42"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 12-15"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 16-18"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 19-21"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 22-24"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 25-26"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 27-29"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 30-31"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 32-34"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 35-37"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 38-40"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 41-42"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 43-45"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 46-47"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Genesis",
+          "ref": "Genesis 48-50"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 1-3"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 4-6"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 7-9"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 10-12"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 13-15"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 16-18"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 19-21"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 22-24"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 25-27"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 28-29"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 30-32"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 33-35"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 36-38"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Exodus",
+          "ref": "Exodus 39-40"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 1-4"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 5-7"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 8-10"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 11-13"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 14-15"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 16-18"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 19-21"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 22-23"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 24-25"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Leviticus",
+          "ref": "Leviticus 26-27"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 1-2"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 3-4"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 5-6"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 7"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 8-10"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 11-13"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 14-15"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 90"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 16-17"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 18-20"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 21-22"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 23-25"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 26-27"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 28-30"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 31-32"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 33-34"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Numbers",
+          "ref": "Numbers 35-36"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 1-2"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 3-4"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 5-7"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 8-10"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 11-13"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 14-16"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 17-20"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 21-23"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 24-27"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 28-29"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 30-31"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Deuteronomy",
+          "ref": "Deuteronomy 32-34"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 91"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 1-4"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 5-8"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 9-11"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 12-15"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 16-18"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 19-21"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Joshua",
+          "ref": "Joshua 22-24"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 1-2"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 3-5"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 6-7"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 8-9"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 10-12"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 13-15"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 16-18"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Judges",
+          "ref": "Judges 19-21"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Ruth",
+          "ref": "Ruth 1-4"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 8,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 1-3"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 9,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 4-8"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 10,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 9-12"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 11,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 13-14"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 12,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 15-17"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 13,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 18-20"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 11, 59"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 14,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 21-24"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 7, 27, 31, 34, 52"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 56, 120, 140-142"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 17,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 25-27"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 17, 35, 54, 63"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 19,
+      "readings": [
+        {
+          "label": "1 Samuel",
+          "ref": "1 Samuel 28-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 18"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 121, 123-125, 128-130"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 21,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 1-4"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 6, 8-10, 14, 16, 19, 21"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 23,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 1-2"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 43-45, 49, 84-85, 87"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 25,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 3-5"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 73, 77-78"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 27,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 6"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 81, 88, 92-93"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 29,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 7-10"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 102-104"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 1,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 5:1-10"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 11-12"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 133"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 106-107"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 4,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 5:11-25"
+        },
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 6:1-23"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 13-16"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 1-2, 15, 22-24, 47, 68"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 89, 96, 100, 101, 105, 132"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 7,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 7"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 17"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 25, 29, 33, 36, 39"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 9,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 8-9"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 18"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 50, 53, 60, 75"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 11,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 10"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 19"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 20"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 65-67, 69-70"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 13,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 11-12"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 20"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 32, 51, 86, 122"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 15,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 13-15"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 3-4, 12-13, 28, 55"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 17,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 16-18"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 26, 40, 58, 61-62, 64"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 19,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 19-21"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 5, 38, 41-42"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 21,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 22-23"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 57"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 95, 97-99"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 23,
+      "readings": [
+        {
+          "label": "2 Samuel",
+          "ref": "2 Samuel 24"
+        },
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 21-22"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 30"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 108-110"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 25,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 23-25"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 131, 138-139, 143-145"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 27,
+      "readings": [
+        {
+          "label": "1 Chronicles",
+          "ref": "1 Chronicles 26-29"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 127"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 111-118"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 29,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 1-2"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 37, 71, 94"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:1-88"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 31,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 3-4"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 1"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 72"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 119:89-176"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Song of Solomon",
+          "ref": "Song of Solomon 1-8"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 1-3"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 4-6"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 7-9"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 10-12"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 13-15"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 16-18"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 19-21"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 22-24"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 11,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 5-6"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 2-3"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 12,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 7"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 4"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 13,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 8"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 5"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 14,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 6-7"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 136"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Psalm",
+          "ref": "Psalm 134, 146-150"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 16,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 9"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 8"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 25-26"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 27-29"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Ecclesiastes",
+          "ref": "Ecclesiastes 1-6"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Ecclesiastes",
+          "ref": "Ecclesiastes 7-12"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 21,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 10-11"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 9"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Proverbs",
+          "ref": "Proverbs 30-31"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 23,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 12-14"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 24,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 10-12"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 25,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 15:1-24"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 13-16"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 26,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 15:25-34"
+        },
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 16:1-34"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 17"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 27,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 17-19"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 28,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 20-21"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 29,
+      "readings": [
+        {
+          "label": "1 Kings",
+          "ref": "1 Kings 22"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 18"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 30,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 19-23"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Obadiah",
+          "ref": "Obadiah"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 82-83"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 2,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 1-4"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 3,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 5-8"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 4,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 9-11"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 5,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 12-13"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 24"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 6,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 14"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 25"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Jonah",
+          "ref": "Jonah 1-4"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 8,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 15"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 26"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 1-4"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 5-8"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Amos",
+          "ref": "Amos 1-5"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Amos",
+          "ref": "Amos 6-9"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 13,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 27"
+        },
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 9-12"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Micah",
+          "ref": "Micah 1-7"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 15,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 28"
+        },
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 16-17"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 13-17"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 18-22"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 23-27"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 19,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 18:1-8"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 29-31"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 48"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Hosea",
+          "ref": "Hosea 1-7"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Hosea",
+          "ref": "Hosea 8-14"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 28-30"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 31-34"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 35-36"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 37-39"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 76"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 40-43"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 44-48"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 28,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 18:9-37"
+        },
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 19:1-37"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 46, 80, 135"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 49-53"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 54-58"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 59-63"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Isaiah",
+          "ref": "Isaiah 64-66"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 2,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 20-21"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 3,
+      "readings": [
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 32-33"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Nahum",
+          "ref": "Nahum 1-3"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 5,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 22-23"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 34-35"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Zephaniah",
+          "ref": "Zephaniah 1-3"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 1-3"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 4-6"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 7-9"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 10-13"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 14-17"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 18-22"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 23-25"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 26-29"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 30-31"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 32-34"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 35-37"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 38-40"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 74, 79"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 19,
+      "readings": [
+        {
+          "label": "2 Kings",
+          "ref": "2 Kings 24-25"
+        },
+        {
+          "label": "2 Chronicles",
+          "ref": "2 Chronicles 36"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Habakkuk",
+          "ref": "Habakkuk 1-3"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 41-45"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 46-48"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 49-50"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Jeremiah",
+          "ref": "Jeremiah 51-52"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 1"
+        },
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 2"
+        },
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 3:1-36"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 3:37-66"
+        },
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 4"
+        },
+        {
+          "label": "Lamentations",
+          "ref": "Lamentations 5:1-22"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 1-4"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 5-8"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 9-12"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 13-15"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 16-17"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 18-19"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 20-21"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 22-23"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 24-27"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 28-31"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 32-34"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 35-37"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 38-39"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 40-41"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 42-43"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 44-45"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Ezekiel",
+          "ref": "Ezekiel 46-48"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Joel",
+          "ref": "Joel 1-3"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Daniel",
+          "ref": "Daniel 1-3"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Daniel",
+          "ref": "Daniel 4-6"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Daniel",
+          "ref": "Daniel 7-9"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Daniel",
+          "ref": "Daniel 10-12"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Ezra",
+          "ref": "Ezra 1-3"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Ezra",
+          "ref": "Ezra 4-6"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 137"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Haggai",
+          "ref": "Haggai 1-2"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Zechariah",
+          "ref": "Zechariah 1-7"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Zechariah",
+          "ref": "Zechariah 8-14"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Esther",
+          "ref": "Esther 1-5"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Esther",
+          "ref": "Esther 6-10"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Ezra",
+          "ref": "Ezra 7-10"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Nehemiah",
+          "ref": "Nehemiah 1-5"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Nehemiah",
+          "ref": "Nehemiah 6-7"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Nehemiah",
+          "ref": "Nehemiah 8-10"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Nehemiah",
+          "ref": "Nehemiah 11-13"
+        },
+        {
+          "label": "Psalm",
+          "ref": "Psalm 126"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Malachi",
+          "ref": "Malachi 1-4"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 1"
+        },
+        {
+          "label": "John",
+          "ref": "John 1:1-14"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 1"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 2:1-38"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 2"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 2:39-52"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 3"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 1"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 3"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 4"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 4-5"
+        },
+        {
+          "label": "John",
+          "ref": "John 1:15-51"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 6,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 2-4"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Mark",
+          "ref": "Mark 2"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 8,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 5"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 12:1-21"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 3"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 6"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 5-7"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 8:1-13"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 7"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 11"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 12:22-50"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 11"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 13"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 8"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 8:14-34"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 4-5"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 9-10"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 14"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 6"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 9:1-17"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 18,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 6"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 15"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 7"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 16"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 8"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 9:18-27"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 17"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 9"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 9:28-62"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 18"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 23,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 7-8"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 24,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 9:1-41"
+        },
+        {
+          "label": "John",
+          "ref": "John 10:1-21"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 10-11"
+        },
+        {
+          "label": "John",
+          "ref": "John 10:22-42"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 12-13"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 27,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 14-15"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 16"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 17:1-10"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 29,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 11"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 17:11-37"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 18:1-14"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 19"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 10"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 1,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 20-21"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 2,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 18:15-43"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 19:1-48"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 3,
+      "readings": [
+        {
+          "label": "Mark",
+          "ref": "Mark 11"
+        },
+        {
+          "label": "John",
+          "ref": "John 12"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 4,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 22"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 12"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 5,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 23"
+        },
+        {
+          "label": "Luke",
+          "ref": "Luke 20-21"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 6,
+      "readings": [
+        {
+          "label": "Mark",
+          "ref": "Mark 13"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 24"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 25"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 26"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 14"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 22"
+        },
+        {
+          "label": "John",
+          "ref": "John 13"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 11,
+      "readings": [
+        {
+          "label": "John",
+          "ref": "John 14-17"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 27"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 15"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 23"
+        },
+        {
+          "label": "John",
+          "ref": "John 18-19"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Matthew",
+          "ref": "Matthew 28"
+        },
+        {
+          "label": "Mark",
+          "ref": "Mark 16"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Luke",
+          "ref": "Luke 24"
+        },
+        {
+          "label": "John",
+          "ref": "John 20-21"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 1-3"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 4-6"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 18,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 7-8"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 9-10"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 20,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 11-12"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 13-14"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 22,
+      "readings": [
+        {
+          "label": "James",
+          "ref": "James 1-5"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 15-16"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 24,
+      "readings": [
+        {
+          "label": "Galatians",
+          "ref": "Galatians 1-3"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 25,
+      "readings": [
+        {
+          "label": "Galatians",
+          "ref": "Galatians 4-6"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 26,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 17"
+        },
+        {
+          "label": "Acts",
+          "ref": "Acts 18:1-18"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 27,
+      "readings": [
+        {
+          "label": "1 Thessalonians",
+          "ref": "1 Thessalonians 1-5"
+        },
+        {
+          "label": "2 Thessalonians",
+          "ref": "2 Thessalonians 1-3"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 18:19-28"
+        },
+        {
+          "label": "Acts",
+          "ref": "Acts 19:1-41"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 29,
+      "readings": [
+        {
+          "label": "1 Corinthians",
+          "ref": "1 Corinthians 1-4"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 30,
+      "readings": [
+        {
+          "label": "1 Corinthians",
+          "ref": "1 Corinthians 5-8"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 1,
+      "readings": [
+        {
+          "label": "1 Corinthians",
+          "ref": "1 Corinthians 9-11"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 2,
+      "readings": [
+        {
+          "label": "1 Corinthians",
+          "ref": "1 Corinthians 12-14"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 3,
+      "readings": [
+        {
+          "label": "1 Corinthians",
+          "ref": "1 Corinthians 15-16"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 4,
+      "readings": [
+        {
+          "label": "2 Corinthians",
+          "ref": "2 Corinthians 1-4"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 5,
+      "readings": [
+        {
+          "label": "2 Corinthians",
+          "ref": "2 Corinthians 5-9"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 6,
+      "readings": [
+        {
+          "label": "2 Corinthians",
+          "ref": "2 Corinthians 10-13"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 7,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 20:1-3"
+        },
+        {
+          "label": "Romans",
+          "ref": "Romans 1-3"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 8,
+      "readings": [
+        {
+          "label": "Romans",
+          "ref": "Romans 4-7"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 9,
+      "readings": [
+        {
+          "label": "Romans",
+          "ref": "Romans 8-10"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 10,
+      "readings": [
+        {
+          "label": "Romans",
+          "ref": "Romans 11-13"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 11,
+      "readings": [
+        {
+          "label": "Romans",
+          "ref": "Romans 14-16"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 12,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 20:4-38"
+        },
+        {
+          "label": "Acts",
+          "ref": "Acts 21"
+        },
+        {
+          "label": "Acts",
+          "ref": "Acts 22"
+        },
+        {
+          "label": "Acts",
+          "ref": "Acts 23:1-35"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 13,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 24-26"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 14,
+      "readings": [
+        {
+          "label": "Acts",
+          "ref": "Acts 27-28"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 15,
+      "readings": [
+        {
+          "label": "Colossians",
+          "ref": "Colossians 1-4"
+        },
+        {
+          "label": "Philemon",
+          "ref": "Philemon"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 16,
+      "readings": [
+        {
+          "label": "Ephesians",
+          "ref": "Ephesians 1-6"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 17,
+      "readings": [
+        {
+          "label": "Philippians",
+          "ref": "Philippians 1-4"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 18,
+      "readings": [
+        {
+          "label": "1 Timothy",
+          "ref": "1 Timothy 1-6"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 19,
+      "readings": [
+        {
+          "label": "Titus",
+          "ref": "Titus 1-3"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 20,
+      "readings": [
+        {
+          "label": "1 Peter",
+          "ref": "1 Peter 1-5"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 21,
+      "readings": [
+        {
+          "label": "Hebrews",
+          "ref": "Hebrews 1-6"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 22,
+      "readings": [
+        {
+          "label": "Hebrews",
+          "ref": "Hebrews 7-10"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 23,
+      "readings": [
+        {
+          "label": "Hebrews",
+          "ref": "Hebrews 11-13"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 24,
+      "readings": [
+        {
+          "label": "2 Timothy",
+          "ref": "2 Timothy 1-4"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 25,
+      "readings": [
+        {
+          "label": "2 Peter",
+          "ref": "2 Peter 1-3"
+        },
+        {
+          "label": "Jude",
+          "ref": "Jude"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 26,
+      "readings": [
+        {
+          "label": "1 John",
+          "ref": "1 John 1-5"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 27,
+      "readings": [
+        {
+          "label": "2 John",
+          "ref": "2 John"
+        },
+        {
+          "label": "3 John",
+          "ref": "3 John"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 28,
+      "readings": [
+        {
+          "label": "Revelation",
+          "ref": "Revelation 1-5"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 29,
+      "readings": [
+        {
+          "label": "Revelation",
+          "ref": "Revelation 6-11"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 30,
+      "readings": [
+        {
+          "label": "Revelation",
+          "ref": "Revelation 12-18"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 31,
+      "readings": [
+        {
+          "label": "Revelation",
+          "ref": "Revelation 19-22"
+        }
+      ]
+    }
+  ]
+}
