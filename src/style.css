@@ -11,8 +11,8 @@ button:disabled{opacity:.4;cursor:default}button:disabled:hover{border-color:var
 .date{text-align:center;margin:16px 0 16px}
 .date h1{margin:0;font:600 26px Georgia,serif}
 .nav{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:14px;flex-wrap:wrap}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
-.tab .s{display:none}
+.tabs{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);gap:8px;margin:0 0 12px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
+.tab .s{display:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tab{min-width:0}
 .tab{text-align:left;padding:10px;border-radius:10px;position:relative}
 .tab .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 .tab .r{font-weight:600;font-size:14px;line-height:1.25;margin-top:2px}
@@ -34,3 +34,7 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .read .li1,.read .li2,.read .m{margin-left:0}
 .read .passage{min-height:8em}.err{color:var(--mute)}.err .retry{margin-left:8px}
 
+.show{display:block;margin:18px auto 4px;padding:10px 22px;font-size:16px;background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.part-h{font:600 13px sans-serif;color:var(--mute);margin:18px 0 4px;text-transform:uppercase;letter-spacing:.05em}
+.cut{color:var(--mute);font-size:13px;text-align:center;margin-top:10px}
+.cont{display:block;margin:10px auto 0;padding:8px 18px;color:var(--accent);border-color:var(--accent)}

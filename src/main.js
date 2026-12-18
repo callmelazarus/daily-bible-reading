@@ -1,15 +1,14 @@
 import './style.css';
-import { plans, getReadings } from './plans.js';
+import { plans, getPlan, getReadings } from './plans.js';
 import { shiftDay, toIso, fromIso } from './dates.js';
 import { fetchPassage as defaultFetch } from './api.js';
 import { TRANSLATIONS, DEFAULT_TRANSLATION } from '../lib/bible.js';
 
 const SCALES = [0.85, 1, 1.15, 1.3, 1.5, 1.75];
-const SHORT = ['OT', 'NT', 'Psalm', 'Proverbs'];
 
 export function createApp(root, deps = {}) {
   const fetchPassage = deps.fetchPassage || defaultFetch;
-  const plan = plans[0];
+  let plan = getPlan(localStorage.getItem('planId')) || plans[0];
   const saved = localStorage.getItem('translation');
   let translation = saved in TRANSLATIONS ? saved : DEFAULT_TRANSLATION;
   const storedScale = SCALES.indexOf(Number(localStorage.getItem('textScale')));
@@ -18,10 +17,13 @@ export function createApp(root, deps = {}) {
   let tab = 0;
   let controller = null;
   let seq = 0;
+  let revealed = false; // verses are only requested after the reader taps Show verses
+  let loaded = {}; // tab index -> { parts: [{ ref, html, next }], copyright } for this day and translation
+  let failure = null; // { tab, message } for the last failed load
 
   root.innerHTML = `<div class="wrap">
     <div class="top">
-      <select aria-label="Plan"><option>${plan.name}</option><option disabled>Chronological (soon)</option><option disabled>M'Cheyne (soon)</option></select>
+      <select aria-label="Plan">${plans.map((p) => `<option value="${p.id}">${p.name}</option>`).join('')}</select>
       <div class="tools">
         <button class="size-down" aria-label="Smaller text">−</button><button class="size-up" aria-label="Larger text">+</button>
         <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
@@ -32,10 +34,11 @@ export function createApp(root, deps = {}) {
     </div>
     <div class="tabs"></div>
     <div class="read"><h2></h2><div class="tr"></div><div class="passage"></div></div>
-    <div class="cr"><span class="pc"></span><br>${plan.copyright}</div>
+    <div class="cr"><span class="pc"></span><br><span class="pcr"></span></div>
   </div>`;
   const $ = (s) => root.querySelector(s);
   $('select[aria-label=Translation]').value = translation;
+  $('select[aria-label=Plan]').value = plan.id;
 
   function applyScale() {
     $('.read').style.setProperty('--scale', String(SCALES[scaleIdx]));
@@ -56,49 +59,160 @@ export function createApp(root, deps = {}) {
     $('h1').textContent = day.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
     $('input[type=date]').value = toIso(day);
     $('.today').classList.toggle('is-today', toIso(day) === toIso(new Date()));
-    $('.tabs').innerHTML = readings.map((r, i) =>
-      `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${SHORT[i]}</div><div class="k">${r.label}</div><div class="r">${r.ref}</div></button>`).join('');
+    $('.tabs').style.setProperty('--cols', String(readings.length));
+    $('.pcr').textContent = plan.copyright;
+    $('.tabs').innerHTML = readings.map((r, i) => {
+      const label = r.ref.startsWith(r.label) ? '' : `<div class="k">${r.label}</div>`; // skip a label that just repeats the reference
+      return `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${r.label}</div>${label}<div class="r">${r.ref}</div></button>`;
+    }).join('');
     $('.read h2').textContent = readings[tab].ref;
     $('.tr').textContent = TRANSLATIONS[translation].name;
     return readings[tab].ref;
   }
 
-  async function load() {
-    const ref = renderHeader();
+  function renderParts(box, L) {
+    box.innerHTML = '';
+    L.parts.forEach((p, i) => {
+      if (L.parts.length > 1) {
+        const h = document.createElement('div');
+        h.className = 'part-h';
+        h.textContent = p.ref;
+        box.append(h);
+      }
+      const d = document.createElement('div');
+      d.className = 'part';
+      d.dataset.i = String(i);
+      d.innerHTML = p.html;
+      box.append(d);
+      if (!p.next) return;
+      if (p.error) {
+        const e = document.createElement('p');
+        e.className = 'err';
+        e.textContent = p.error;
+        const r = document.createElement('button');
+        r.className = 'retry';
+        r.textContent = 'Retry';
+        r.onclick = () => continueReading(i);
+        e.append(r);
+        box.append(e);
+        return;
+      }
+      const note = document.createElement('div');
+      note.className = 'cut';
+      note.textContent = `More of ${p.ref} to load.`;
+      const b = document.createElement('button');
+      b.className = 'cont';
+      b.textContent = 'Continue reading';
+      b.disabled = Boolean(p.busy);
+      b.onclick = () => continueReading(i);
+      box.append(note, b);
+    });
+  }
+
+  // Loads the rest of one part of the open reading and appends it to that part.
+  async function continueReading(i) {
+    const L = loaded[tab];
+    const p = L?.parts[i];
+    if (!p || !p.next || p.busy) return;
+    p.busy = true;
+    p.error = null;
+    renderPassage();
     controller?.abort();
-    controller = new AbortController();
+    const ctl = (controller = new AbortController());
     const mine = ++seq;
-    const box = $('.passage');
-    box.innerHTML = '<p class="err">Loading…</p>';
-    $('.pc').textContent = '';
     try {
-      const data = await fetchPassage(ref, translation, controller.signal);
-      if (mine !== seq) return;
-      box.innerHTML = data.html;
-      $('.pc').textContent = data.copyright;
+      const data = await fetchPassage(getReadings(plan, day)[tab].ref, translation, ctl.signal, { part: i, from: p.next });
+      if (mine !== seq) { p.busy = false; return; }
+      const got = data.parts[0];
+      p.html += got.html;
+      p.next = got.next;
+      if (data.copyright && !L.copyright) L.copyright = data.copyright;
     } catch (e) {
-      if (mine !== seq) return;
+      if (mine !== seq) { p.busy = false; return; }
+      p.error = e.message || 'Could not load the rest of this reading.';
+    }
+    p.busy = false;
+    renderPassage();
+  }
+
+  function renderPassage() {
+    const box = $('.passage');
+    const L = loaded[tab];
+    $('.pc').textContent = revealed && L ? L.copyright : '';
+    if (!revealed) {
+      box.innerHTML = '<button class="show">Show verses</button>';
+      $('.show').onclick = reveal;
+    } else if (L) {
+      renderParts(box, L);
+    } else if (failure && failure.tab === tab) {
       box.innerHTML = '';
       const p = document.createElement('p');
       p.className = 'err';
-      p.textContent = e.message || 'Could not load this passage.';
+      p.textContent = failure.message;
       const b = document.createElement('button');
       b.className = 'retry';
       b.textContent = 'Retry';
-      b.onclick = load;
+      b.onclick = ensureLoaded;
       p.append(b);
       box.append(p);
+    } else {
+      box.innerHTML = '<p class="err">Loading…</p>';
     }
   }
 
+  // Shows the selected reading: from memory if loaded, otherwise requests it (only once revealed).
+  async function ensureLoaded() {
+    controller?.abort();
+    controller = null;
+    const mine = ++seq;
+    failure = null;
+    for (const L of Object.values(loaded)) for (const p of L.parts) p.busy = false; // aborted above
+    renderPassage();
+    if (!revealed || loaded[tab]) return;
+    const ctl = (controller = new AbortController());
+    const t = tab;
+    try {
+      const data = await fetchPassage(getReadings(plan, day)[t].ref, translation, ctl.signal);
+      if (mine !== seq) return;
+      loaded[t] = { parts: data.parts.map((p) => ({ ...p })), copyright: data.copyright };
+    } catch (e) {
+      if (mine !== seq) return;
+      failure = { tab: t, message: e.message || 'Could not load this passage.' };
+    }
+    renderPassage();
+  }
+
+  function reveal() {
+    if (revealed) return;
+    revealed = true;
+    ensureLoaded();
+  }
+
   const toTop = () => window.scrollTo(0, 0);
-  const selectDay = (d) => { day = d; tab = 0; toTop(); load(); };
-  const selectTab = (i) => { tab = i; toTop(); load(); };
+  const selectDay = (d) => {
+    controller?.abort();
+    seq++;
+    day = d; tab = 0; revealed = false; loaded = {}; failure = null;
+    toTop();
+    renderHeader();
+    renderPassage();
+  };
+  const selectTab = (i) => {
+    if (!Number.isInteger(i) || i < 0 || i >= getReadings(plan, day).length) return;
+    tab = i; toTop(); renderHeader(); ensureLoaded();
+  };
 
   $('select[aria-label=Translation]').onchange = (e) => {
     translation = e.target.value;
     localStorage.setItem('translation', translation);
-    load();
+    loaded = {};
+    renderHeader();
+    ensureLoaded();
+  };
+  $('select[aria-label=Plan]').onchange = (e) => {
+    plan = getPlan(e.target.value) || plans[0];
+    localStorage.setItem('planId', plan.id);
+    selectDay(day);
   };
   $('.prev').onclick = () => selectDay(shiftDay(day, -1));
   $('.next').onclick = () => selectDay(shiftDay(day, 1));
@@ -106,7 +220,8 @@ export function createApp(root, deps = {}) {
   $('input[type=date]').onchange = (e) => { const d = fromIso(e.target.value); if (d) selectDay(d); };
   $('.tabs').onclick = (e) => { const t = e.target.closest('.tab'); if (t) selectTab(+t.dataset.i); };
 
-  load();
+  renderHeader();
+  renderPassage();
   return { selectDay, selectTab };
 }
 
