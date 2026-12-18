@@ -68,6 +68,7 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .votd[hidden]{display:none}
 .votd-text{margin:0;font:19px/1.7 Georgia,serif}
 .votd-text p{margin:0}
+.votd-text .nd{font-variant:small-caps}
 .votd-text .v,.votd-text .s1,.votd-text .s2,.votd-text .ms1{display:none}
 .votd-ref{margin-top:14px;font:italic 15px Georgia,serif;color:var(--accent)}
 .votd-cr{margin-top:24px;font-size:10px;color:var(--mute)}

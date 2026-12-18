@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { startApp } from '../src/main.js';
 import { plans } from '../src/plans.js';
+import { verseFor } from '../src/verses.js';
 
 const CHRONO = 'chronological-bible-in-a-year';
 let root;
@@ -82,9 +83,9 @@ describe('verse of the day', () => {
     const fetchPassage = vi.fn(ok);
     start({ fetchPassage });
     await tick();
-    expect(fetchPassage.mock.calls[0].slice(0, 2)).toEqual(['Romans 5:1', 'niv']);
+    expect(fetchPassage.mock.calls[0].slice(0, 2)).toEqual([verseFor(new Date()), 'niv']);
     expect(q('.votd-text').textContent).toContain('Therefore');
-    expect(q('.votd-ref').textContent).toBe('Romans 5:1 · NIV');
+    expect(q('.votd-ref').textContent).toBe(`${verseFor(new Date())} · NIV`);
     expect(q('.votd-cr').textContent).toBe('Verse copyright');
     expect(q('.landing').lastElementChild).toBe(q('.votd-cr')); // at the very bottom
     expect(q('.votd').compareDocumentPosition(q('.pick-plan')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
