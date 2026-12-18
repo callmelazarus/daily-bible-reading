@@ -23,7 +23,7 @@ export function createApp(root, deps = {}) {
 
   root.innerHTML = `<div class="wrap">
     <div class="top">
-      <select aria-label="Plan">${plans.map((p) => `<option value="${p.id}">${p.name}</option>`).join('')}</select>
+      <label class="plan"><span class="plan-label" aria-hidden="true">📖 Plan ▾</span><select aria-label="Plan">${plans.map((p) => `<option value="${p.id}">${p.name}</option>`).join('')}</select></label>
       <div class="tools">
         <button class="size-down" aria-label="Smaller text">−</button><button class="size-up" aria-label="Larger text">+</button>
         <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>

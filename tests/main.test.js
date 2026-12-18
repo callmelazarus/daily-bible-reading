@@ -486,3 +486,13 @@ describe('createApp', () => {
     });
   });
 });
+
+describe('plan picker', () => {
+  it('shows a compact "Plan" label over the picker instead of the plan name', () => {
+    const root = document.createElement('div');
+    createApp(root, { fetchPassage: async () => ({}) });
+    const box = root.querySelector('.plan');
+    expect(box.querySelector('.plan-label').textContent).toBe('📖 Plan ▾');
+    expect(box.querySelector('select[aria-label=Plan]')).not.toBeNull();
+  });
+});

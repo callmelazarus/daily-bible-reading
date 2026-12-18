@@ -38,3 +38,9 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .part-h{font:600 13px sans-serif;color:var(--mute);margin:18px 0 4px;text-transform:uppercase;letter-spacing:.05em}
 .cut{color:var(--mute);font-size:13px;text-align:center;margin-top:10px}
 .cont{display:block;margin:10px auto 0;padding:8px 18px;color:var(--accent);border-color:var(--accent)}
+
+/* Plan picker: a short label, with the native select invisible on top of it */
+.plan{position:relative;display:inline-block}
+.plan-label{display:block;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.plan select{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
+.plan:focus-within .plan-label{outline:2px solid var(--accent);outline-offset:1px}
