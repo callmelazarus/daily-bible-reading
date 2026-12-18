@@ -5,7 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
-- Implemented the plan `docs/superpowers/plans/2026-12-17-tap-to-show-and-chronological-plan.md` (6 tasks), test-first, uncommitted.
+- Implemented the plan `docs/superpowers/plans/2026-12-17-tap-to-show-and-chronological-plan.md` (6 tasks), test-first. Committed and pushed as `72d955b`.
 - `lib/bible.js`: `toRanges` converts every reference form in both plans (verse ranges, chapter ranges, single chapters, lists, bare single-chapter books, cross-book) into API.Bible ranges; `isFromInRange` and `nextVerseId` support Continue.
 - `/api/passage`: fetches a reading's ranges one after another, detects the 200-verse cap (`verseCount` 200 and the returned id ends early), and returns `parts: [{ ref, html, next }]`. Accepts `part` and `from` to continue one part; rejects anything out of range with 400 and no upstream call.
 - Client: Show verses button (no calls on open or day change), tabs load lazily once revealed, Continue reading button per cut-off part, plan picker with both plans (saved per device), 1 to 4 tabs per day.
@@ -66,7 +66,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Review leftovers (minor, not fixed):** a chapter-level reading of exactly 200+ verses shows a Continue button that returns nothing; `nextVerseId` assumes a verse-form id on a truncated response (unverified live); re-tapping the current tab cancels an in-flight Continue; `t=constructor` burns one upstream call (use `Object.hasOwn(TRANSLATIONS, t)`).
 - **Blank response:** an empty API response shows as an empty passage with no error.
 - **Function time:** a list reading makes up to 6 sequential API calls in one function run; not yet confirmed to fit Vercel's function time limit on the deployed site.
-- **Not yet deployed:** the tap-to-show, Continue and chronological changes are not committed or deployed.
+- **Deploy check:** the tap-to-show, Continue and chronological changes are pushed (`72d955b`); the deployed site has not been checked in a browser or on a phone.
 - **Leftover:** the design doc and plan still mention the ESV in places; the design doc has a revision note at the top.
 - **Sharing:** the reading plan is © Tyndale House Publishers, used by permission, so the app is for personal use unless permission is obtained.
 - **Merge:** `feature/app` has not been merged to `main`.
