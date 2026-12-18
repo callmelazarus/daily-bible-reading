@@ -5,7 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
-- Replaced the wide plan dropdown with a compact "📖 Plan ▾" button that opens the same native menu (the owner's idea; long plan names took too much width).
+- Replaced the wide plan dropdown with a compact "📖 Plans ▾" button that opens the same native menu (the owner's idea; long plan names took too much width).
 - Implemented the plan `docs/superpowers/plans/2026-12-17-tap-to-show-and-chronological-plan.md` (6 tasks), test-first. Committed and pushed as `72d955b`.
 - `lib/bible.js`: `toRanges` converts every reference form in both plans (verse ranges, chapter ranges, single chapters, lists, bare single-chapter books, cross-book) into API.Bible ranges; `isFromInRange` and `nextVerseId` support Continue.
 - `/api/passage`: fetches a reading's ranges one after another, detects the 200-verse cap (`verseCount` 200 and the returned id ends early), and returns `parts: [{ ref, html, next }]`. Accepts `part` and `from` to continue one part; rejects anything out of range with 400 and no upstream call.
