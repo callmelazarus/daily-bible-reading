@@ -39,12 +39,6 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .cut{color:var(--mute);font-size:13px;text-align:center;margin-top:10px}
 .cont{display:block;margin:10px auto 0;padding:8px 18px;color:var(--accent);border-color:var(--accent)}
 
-/* Plan picker: a short label, with the native select invisible on top of it */
-.plan{position:relative;display:inline-block}
-.plan-label{display:block;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
-.plan select{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
-.plan:focus-within .plan-label{outline:2px solid var(--accent);outline-offset:1px}
-
 /* Date picker: the heading is the control, with the native date input invisible on top of it */
 .date h1{position:relative;display:inline-block}
 .date h1 .caret{font:14px sans-serif;color:var(--mute);vertical-align:middle}
@@ -60,3 +54,10 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
   background:radial-gradient(ellipse at 50% 50%,var(--accent-soft) 0%,color-mix(in srgb,var(--accent-soft) 55%,transparent) 38%,transparent 72%);transition:filter .2s}
 .read .show:hover{filter:brightness(1.08)}
 .read .show:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+
+/* Landing page: today and one outlined button per plan */
+.landing{max-width:460px;padding-top:12vh;text-align:center}
+.landing h1{margin:0 0 32px;font:600 28px Georgia,serif}
+.pick-plan{display:block;width:100%;min-height:110px;margin:0 0 16px;padding:20px;border-radius:16px;font-size:19px;font-weight:600;color:var(--ink);background:var(--card);border-color:var(--line);transition:border-color .2s}
+.pick-plan:hover{border-color:var(--accent)}
+.pick-plan:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

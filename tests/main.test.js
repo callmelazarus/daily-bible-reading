@@ -401,39 +401,10 @@ describe('createApp', () => {
   });
 
   describe('plans and tabs', () => {
-    const planSel = () => root.querySelector('select[aria-label=Plan]');
-    const choose = (id) => { planSel().value = id; planSel().dispatchEvent(new Event('change')); };
     const CHRONO = 'chronological-bible-in-a-year';
 
-    it('lists both plans by name with nothing disabled and defaults to the One Year plan', () => {
-      createApp(root, { fetchPassage: async (r) => ok(r) });
-      expect([...planSel().options].map((o) => o.textContent)).toEqual(plans.map((p) => p.name));
-      expect([...planSel().options].some((o) => o.disabled)).toBe(false);
-      expect(planSel().value).toBe('one-year-bible');
-    });
-
-    it('choosing a plan saves it, re-renders and makes no request', () => {
-      const fetchPassage = vi.fn(async (r) => ok(r));
-      const app = createApp(root, { fetchPassage });
-      choose(CHRONO);
-      app.selectDay(new Date(2026, 0, 1));
-      expect(localStorage.getItem('planId')).toBe(CHRONO);
-      expect(root.querySelector('.tab .r').textContent).toBe('Genesis 1-3');
-      expect(fetchPassage).not.toHaveBeenCalled();
-    });
-
-    it('starts on the saved plan and falls back for an unknown one', () => {
-      localStorage.setItem('planId', CHRONO);
-      createApp(root, { fetchPassage: async (r) => ok(r) });
-      expect(planSel().value).toBe(CHRONO);
-      localStorage.setItem('planId', 'nope');
-      createApp(root, { fetchPassage: async (r) => ok(r) });
-      expect(planSel().value).toBe('one-year-bible');
-    });
-
     it('shows one tab per reading: 1 on Jan 1, 3 on May 4 of the chronological plan', () => {
-      const app = createApp(root, { fetchPassage: async (r) => ok(r) });
-      choose(CHRONO);
+      const app = createApp(root, { planId: CHRONO, fetchPassage: async (r) => ok(r) });
       app.selectDay(new Date(2026, 0, 1));
       expect(root.querySelectorAll('.tab')).toHaveLength(1);
       expect(root.querySelector('.tabs').style.getPropertyValue('--cols')).toBe('1');
@@ -444,56 +415,31 @@ describe('createApp', () => {
 
     it('ignores a tab index the day does not have', () => {
       const fetchPassage = vi.fn(async (r) => ok(r));
-      const app = createApp(root, { fetchPassage });
-      choose(CHRONO);
+      const app = createApp(root, { planId: CHRONO, fetchPassage });
       app.selectDay(new Date(2026, 0, 1));
       app.selectTab(2);
       expect(root.querySelector('.tab.on')).toBe(root.querySelector('.tab'));
       expect(root.querySelector('.read h2').textContent).toBe('Genesis 1-3');
     });
 
-    it('switching plan from tab 4 lands on tab 1, hides verses and aborts any request', async () => {
-      const signals = [];
-      const fetchPassage = vi.fn((ref, tr, signal) => { signals.push(signal); return new Promise(() => {}); });
-      const app = createApp(root, { fetchPassage });
-      app.selectTab(3);
-      show();
-      choose(CHRONO);
-      expect(signals[0].aborted).toBe(true);
-      expect(root.querySelector('.tab.on')).toBe(root.querySelector('.tab'));
-      expect(root.querySelector('.show')).not.toBeNull();
-      expect(fetchPassage).toHaveBeenCalledTimes(1);
-    });
-
     it('tabs show each reading\'s own label, and drop a label that just repeats the reference', () => {
       const app = createApp(root, { fetchPassage: async (r) => ok(r) });
       expect([...root.querySelectorAll('.tab .s')].map((e) => e.textContent)).toEqual(['Old Testament', 'New Testament', 'Psalm', 'Proverbs']);
-      choose(CHRONO);
-      app.selectDay(new Date(2026, 4, 4));
+      const chrono = createApp(root, { planId: CHRONO, fetchPassage: async (r) => ok(r) });
+      chrono.selectDay(new Date(2026, 4, 4));
       expect([...root.querySelectorAll('.tab .s')].map((e) => e.textContent)).toEqual(['2 Samuel', '2 Samuel', '1 Chronicles']);
       expect(root.querySelector('.tab .k')).toBeNull();
     });
 
     it('shows the selected plan\'s credit and requests its reference', async () => {
       const fetchPassage = vi.fn(async (r) => ok(r));
-      const app = createApp(root, { fetchPassage });
-      choose(CHRONO);
+      const app = createApp(root, { planId: CHRONO, fetchPassage });
       app.selectDay(new Date(2026, 0, 1));
       expect(root.querySelector('.cr').textContent).toContain('Back to the Bible');
       expect(root.querySelector('.cr').textContent).not.toContain('Tyndale');
       show(); await tick();
       expect(fetchPassage.mock.calls[0][0]).toBe('Genesis 1-3');
     });
-  });
-});
-
-describe('plan picker', () => {
-  it('shows a compact "Plans" label over the picker instead of the plan name', () => {
-    const root = document.createElement('div');
-    createApp(root, { fetchPassage: async () => ({}) });
-    const box = root.querySelector('.plan');
-    expect(box.querySelector('.plan-label').textContent).toBe('📖 Plans ▾');
-    expect(box.querySelector('select[aria-label=Plan]')).not.toBeNull();
   });
 });
 

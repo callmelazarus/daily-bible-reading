@@ -2,13 +2,14 @@ import './style.css';
 import { plans, getPlan, getReadings } from './plans.js';
 import { shiftDay, toIso, fromIso } from './dates.js';
 import { fetchPassage as defaultFetch } from './api.js';
+import { renderLanding } from './landing.js';
 import { TRANSLATIONS, DEFAULT_TRANSLATION } from '../lib/bible.js';
 
 const SCALES = [0.85, 1, 1.15, 1.3, 1.5, 1.75];
 
 export function createApp(root, deps = {}) {
   const fetchPassage = deps.fetchPassage || defaultFetch;
-  let plan = getPlan(localStorage.getItem('planId')) || plans[0];
+  const plan = getPlan(deps.planId) || plans[0];
   const saved = localStorage.getItem('translation');
   let translation = saved in TRANSLATIONS ? saved : DEFAULT_TRANSLATION;
   const storedScale = SCALES.indexOf(Number(localStorage.getItem('textScale')));
@@ -23,7 +24,7 @@ export function createApp(root, deps = {}) {
 
   root.innerHTML = `<div class="wrap">
     <div class="top">
-      <label class="plan"><span class="plan-label" aria-hidden="true">📖 Plans ▾</span><select aria-label="Plan">${plans.map((p) => `<option value="${p.id}">${p.name}</option>`).join('')}</select></label>
+      <button class="back">‹ Plans</button>
       <div class="tools">
         <button class="size-down" aria-label="Smaller text">−</button><button class="size-up" aria-label="Larger text">+</button>
         <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
@@ -38,7 +39,6 @@ export function createApp(root, deps = {}) {
   </div>`;
   const $ = (s) => root.querySelector(s);
   $('select[aria-label=Translation]').value = translation;
-  $('select[aria-label=Plan]').value = plan.id;
 
   function applyScale() {
     $('.read').style.setProperty('--scale', String(SCALES[scaleIdx]));
@@ -209,11 +209,7 @@ export function createApp(root, deps = {}) {
     renderHeader();
     ensureLoaded();
   };
-  $('select[aria-label=Plan]').onchange = (e) => {
-    plan = getPlan(e.target.value) || plans[0];
-    localStorage.setItem('planId', plan.id);
-    selectDay(day);
-  };
+  $('.back').onclick = () => deps.onBack?.();
   $('.prev').onclick = () => selectDay(shiftDay(day, -1));
   $('.next').onclick = () => selectDay(shiftDay(day, 1));
   $('.today').onclick = () => selectDay(new Date());
@@ -224,11 +220,40 @@ export function createApp(root, deps = {}) {
 
   renderHeader();
   renderPassage();
-  return { selectDay, selectTab };
+  // Leaving the screen: drop any request still in flight.
+  const destroy = () => { controller?.abort(); seq++; };
+  return { selectDay, selectTab, destroy };
+}
+
+// The landing page always comes first. An opened plan is a history entry, so the phone's
+// back button returns to the landing page.
+export function startApp(root, deps = {}) {
+  let reader = null;
+  const render = () => {
+    reader?.destroy();
+    reader = null;
+    const plan = getPlan(history.state?.planId);
+    if (plan) reader = createApp(root, { ...deps, planId: plan.id, onBack: () => history.back() });
+    else renderLanding(root, (planId) => { history.pushState({ planId }, ''); render(); });
+    window.scrollTo(0, 0);
+  };
+  // A landing page left open overnight should show the new day.
+  const wake = () => { if (!reader && document.visibilityState !== 'hidden') render(); };
+  window.addEventListener('popstate', render);
+  document.addEventListener('visibilitychange', wake);
+  history.replaceState(null, ''); // a reload starts on the landing page too
+  render();
+  return {
+    stop: () => {
+      reader?.destroy();
+      window.removeEventListener('popstate', render);
+      document.removeEventListener('visibilitychange', wake);
+    },
+  };
 }
 
 if (typeof document !== 'undefined' && document.getElementById('app')) {
-  createApp(document.getElementById('app'));
+  startApp(document.getElementById('app'));
 }
 
 if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && import.meta.env?.PROD) {

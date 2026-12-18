@@ -5,6 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
+- Added a landing page: today's date and one button per plan (`src/landing.js`, `startApp` in `src/main.js`). The reading screen has ‹ Plans instead of the plan dropdown, and the back button returns to the landing page.
 - Show verses is now the whole reading card: a soft central gradient with no button border (CSS only; checked in headless Chrome in light and dark).
 - Added `mockup/date-picker.html` with three date picker layouts (calendar icon, tappable heading, arrows beside the date); the owner picked B.
 - Built option B: the date heading (with ▾) is now the date picker and the separate date box is gone.
@@ -45,7 +46,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Plan data:** `plans/one-year-bible.json`, all 365 days parsed from the One Year Bible PDF (4 readings per day).
 - **UI:** responsive page ported from the mockup. Date, Prev/Next, date picker, Today button, four reading tabs (sticky), dark mode, phone and desktop layouts. Today button text is tinted when viewing today.
 - **Tap to show and Continue:** opening or changing day makes no API call; Show verses loads the open reading, other tabs load when tapped; Continue reading loads the rest of a reading over 200 verses (one call per tap).
-- **Plans:** One Year and Chronological Bible-in-a-Year, chosen from the header dropdown and saved per device; tabs follow each day's 1 to 4 readings.
+- **Plans:** One Year and Chronological Bible-in-a-Year, chosen on the landing page (not saved); tabs follow each day's 1 to 4 readings.
 - **Translations:** NIV (default) and NLT through API.Bible, chosen from the header dropdown and remembered per device. Footer shows the copyright notice API.Bible returns for each passage.
 - **Passage function:** `/api/passage` takes `q` (reference), `t` (translation) and, to continue, `part` and `from`. It only accepts references from the registered plans, in canonical form, with no other query params. The key stays server-side (`API_BIBLE_KEY`).
 - **Text size:** − / + buttons left of the translation dropdown, six steps (85% to 175%), remembered per device.
@@ -57,6 +58,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Abuse protection:** per-visitor rate limit added by the owner on `/api/passage` in the Vercel Firewall (2026-12-16). The exact limit and action are set in the Vercel dashboard and are not recorded here.
 
 ## Decisions
+- **Landing page every time** (owner's choice): the app always opens on the landing page, including after a reload, rather than the last plan. The plan is no longer saved per device.
 - ESV dropped: the ESV API did not work out for this project (reason given by the owner: it did not allow use by an app built with AI), and API.Bible does not carry the ESV. Switched to NIV and NLT. See README.
 - No accounts, progress tracking or "mark as read".
 - Feb 29 shows Feb 28's readings (the plan has 365 days).
