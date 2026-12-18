@@ -21,14 +21,12 @@ const goBack = () => new Promise((resolve) => {
 const start = (deps = {}) => { win?.stop(); win = startApp(root, deps); return win; };
 
 describe('landing page', () => {
-  it('shows today and one button per plan, with no request', () => {
-    const fetchPassage = vi.fn();
+  it('shows the app title and one button per plan', () => {
+    const fetchPassage = vi.fn(() => new Promise(() => {}));
     start({ fetchPassage });
-    const today = new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
-    expect(q('.landing h1').textContent).toBe(today);
+    expect(q('.landing h1').textContent).toBe('My Daily Bread');
     expect(plansButtons().map((b) => b.textContent)).toEqual(plans.map((p) => p.name));
     expect(q('.tabs')).toBeNull();
-    expect(fetchPassage).not.toHaveBeenCalled();
   });
 
   it('is shown on every start, even after a plan was opened before', () => {
@@ -49,7 +47,7 @@ describe('landing page', () => {
 
   it('‹ Plans returns to the landing page and aborts any request', async () => {
     const signals = [];
-    start({ fetchPassage: (r, t, signal) => { signals.push(signal); return new Promise(() => {}); } });
+    start({ fetchPassage: (r, t, signal) => { if (signal) signals.push(signal); return new Promise(() => {}); } });
     openPlan(CHRONO);
     q('.show').click();
     await goBack();
@@ -68,17 +66,56 @@ describe('landing page', () => {
     expect(q('.cr').textContent).toContain('Back to the Bible');
   });
 
-  it('updates the date when the app comes back on a later day', () => {
-    vi.useFakeTimers();
-    try {
-      vi.setSystemTime(new Date(2026, 0, 1, 23, 0));
-      start();
-      vi.setSystemTime(new Date(2026, 0, 2, 7, 0));
-      document.dispatchEvent(new Event('visibilitychange'));
-      expect(q('.landing h1').textContent).toContain('2');
-      expect(q('.landing h1').textContent).toBe(new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' }));
-    } finally {
-      vi.useRealTimers();
-    }
+  it('redraws when the app comes back, so the verse follows the day', () => {
+    start({ fetchPassage: () => new Promise(() => {}) });
+    const before = q('.landing');
+    document.dispatchEvent(new Event('visibilitychange'));
+    expect(q('.landing')).not.toBe(before);
+  });
+});
+
+describe('verse of the day', () => {
+  const tick = () => new Promise((r) => setTimeout(r, 0));
+  const ok = async (ref) => ({ ref, copyright: 'Verse copyright', parts: [{ ref, html: '<p><span class="v">1</span>Therefore</p>', next: null }] });
+
+  it('shows the verse above the plans, with its reference, translation and copyright', async () => {
+    const fetchPassage = vi.fn(ok);
+    start({ fetchPassage });
+    await tick();
+    expect(fetchPassage.mock.calls[0].slice(0, 2)).toEqual(['Romans 5:1', 'niv']);
+    expect(q('.votd-text').textContent).toContain('Therefore');
+    expect(q('.votd-ref').textContent).toBe('Romans 5:1 · NIV');
+    expect(q('.votd-cr').textContent).toBe('Verse copyright');
+    expect(q('.landing').lastElementChild).toBe(q('.votd-cr')); // at the very bottom
+    expect(q('.votd').compareDocumentPosition(q('.pick-plan')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it('uses the saved translation', () => {
+    localStorage.setItem('translation', 'nlt');
+    const fetchPassage = vi.fn(ok);
+    start({ fetchPassage });
+    expect(fetchPassage.mock.calls[0][1]).toBe('nlt');
+  });
+
+  it('requests the verse once, however often the landing page is shown', async () => {
+    const fetchPassage = vi.fn(ok);
+    start({ fetchPassage });
+    await tick();
+    openPlan(CHRONO);
+    await goBack();
+    await tick();
+    expect(fetchPassage).toHaveBeenCalledTimes(1);
+    expect(q('.votd-text').textContent).toContain('Therefore');
+  });
+
+  it('stays hidden if the verse cannot be loaded, and tries again next time', async () => {
+    const fetchPassage = vi.fn(async () => { throw new Error('down'); });
+    start({ fetchPassage });
+    await tick();
+    expect(q('.votd').hidden).toBe(true);
+    expect(plansButtons()).toHaveLength(plans.length);
+    openPlan(CHRONO);
+    await goBack();
+    expect(fetchPassage).toHaveBeenCalledTimes(2);
   });
 });

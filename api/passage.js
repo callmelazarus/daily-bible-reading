@@ -1,6 +1,6 @@
 import {
-  DEFAULT_TRANSLATION, TRANSLATIONS, buildPassageUrl, isAllowedRef, isFromInRange, nextVerseId,
-  normalizeRef, toRanges,
+  DEFAULT_TRANSLATION, TRANSLATIONS, buildPassageUrl, isAllowedRef, isDailyVerse, isFromInRange,
+  nextVerseId, normalizeRef, toRanges,
 } from '../lib/bible.js';
 
 const UNAVAILABLE = 'The Bible service is unavailable. Try again shortly.';
@@ -59,7 +59,8 @@ export default async function handler(req, res) {
       copyright = copyright || got.copyright;
       parts.push({ ref: range.ref, html: got.html, next: got.next });
     }
-    res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=600');
+    // A verse of the day is asked for by every visitor, so the CDN keeps it for the whole day.
+    res.setHeader('Cache-Control', `public, s-maxage=${isDailyVerse(q) ? 86400 : 3600}, stale-while-revalidate=600`);
     return res.status(200).json({ ref: q, translation: t, copyright, parts });
   } catch {
     return res.status(503).json({ error: UNAVAILABLE });

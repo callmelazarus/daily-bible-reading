@@ -34,3 +34,7 @@ All passage text comes from [API.Bible](https://scripture.api.bible/), which pro
 - Passage text is never cached by the service worker; `/api/passage` sends a 1-hour CDN cache header. Check the NIV/NLT license terms before relying on that.
 - The One Year plan is © Tyndale House Publishers, used by permission; the chronological schedule is © Back to the Bible (Joni and Friends). Permission to use either in a public app has not been checked, so this app is for personal use.
 - The copyright notice shown in the footer is the one API.Bible returns with each passage.
+
+## Verse of the day
+
+Edit `verses/daily-verses.json` to change the list. Each entry is a reference such as `"Romans 5:1"` or `"Romans 5:1-2"`. One verse is shown per date, and the list repeats. Run `npm test` after editing to catch typos.

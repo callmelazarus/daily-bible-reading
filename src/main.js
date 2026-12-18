@@ -229,15 +229,16 @@ export function createApp(root, deps = {}) {
 // back button returns to the landing page.
 export function startApp(root, deps = {}) {
   let reader = null;
+  const landingDeps = { fetchPassage: deps.fetchPassage || defaultFetch, seen: new Map() };
   const render = () => {
     reader?.destroy();
     reader = null;
     const plan = getPlan(history.state?.planId);
     if (plan) reader = createApp(root, { ...deps, planId: plan.id, onBack: () => history.back() });
-    else renderLanding(root, (planId) => { history.pushState({ planId }, ''); render(); });
+    else renderLanding(root, (planId) => { history.pushState({ planId }, ''); render(); }, landingDeps);
     window.scrollTo(0, 0);
   };
-  // A landing page left open overnight should show the new day.
+  // A landing page left open overnight should show the new day's verse.
   const wake = () => { if (!reader && document.visibilityState !== 'hidden') render(); };
   window.addEventListener('popstate', render);
   document.addEventListener('visibilitychange', wake);

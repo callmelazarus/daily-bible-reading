@@ -5,6 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
+- Added a verse of the day above the plans on the landing page, from a curated list in `verses/daily-verses.json` (only Romans 5:1 so far; the owner will supply more). Checked against the real API in NIV and NLT. The verse has a double hairline frame and its copyright sits at the bottom of the page. The landing page heading is now the title "My Daily Bread" instead of the date.
 - Added a landing page: today's date and one button per plan (`src/landing.js`, `startApp` in `src/main.js`). The reading screen has ‹ Plans instead of the plan dropdown, and the back button returns to the landing page.
 - Show verses is now the whole reading card: a soft central gradient with no button border (CSS only; checked in headless Chrome in light and dark).
 - Added `mockup/date-picker.html` with three date picker layouts (calendar icon, tappable heading, arrows beside the date); the owner picked B.
@@ -58,6 +59,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Abuse protection:** per-visitor rate limit added by the owner on `/api/passage` in the Vercel Firewall (2026-12-16). The exact limit and action are set in the Vercel dashboard and are not recorded here.
 
 ## Decisions
+- **Verse of the day:** a hand-picked list of references stored in the app, one per date, repeating when shorter than the year (not random). Verse text comes from API.Bible and is cached for a day.
 - **Landing page every time** (owner's choice): the app always opens on the landing page, including after a reload, rather than the last plan. The plan is no longer saved per device.
 - ESV dropped: the ESV API did not work out for this project (reason given by the owner: it did not allow use by an app built with AI), and API.Bible does not carry the ESV. Switched to NIV and NLT. See README.
 - No accounts, progress tracking or "mark as read".
