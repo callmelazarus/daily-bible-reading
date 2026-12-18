@@ -5,6 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
+- Show verses is now the whole reading card: a soft central gradient with no button border (CSS only; checked in headless Chrome in light and dark).
 - Added `mockup/date-picker.html` with three date picker layouts (calendar icon, tappable heading, arrows beside the date); the owner picked B.
 - Built option B: the date heading (with ▾) is now the date picker and the separate date box is gone.
 - Replaced the wide plan dropdown with a compact "📖 Plans ▾" button that opens the same native menu (the owner's idea; long plan names took too much width).
