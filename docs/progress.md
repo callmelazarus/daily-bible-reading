@@ -5,6 +5,7 @@ Last updated: 2026-12-17
 ## Log
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
+- Browser tab title changed to "My Daily Bread" to match the landing page heading.
 - Added a verse of the day above the plans on the landing page, from a curated list in `verses/daily-verses.json` (only Romans 5:1 so far; the owner will supply more). Checked against the real API in NIV and NLT. The verse has a double hairline frame and its copyright sits at the bottom of the page. The landing page heading is now the title "My Daily Bread" instead of the date.
 - Added a landing page: today's date and one button per plan (`src/landing.js`, `startApp` in `src/main.js`). The reading screen has ‹ Plans instead of the plan dropdown, and the back button returns to the landing page.
 - Show verses is now the whole reading card: a soft central gradient with no button border (CSS only; checked in headless Chrome in light and dark).
