@@ -29,8 +29,8 @@ export function createApp(root, deps = {}) {
         <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
       </div>
     </div>
-    <div class="date"><h1></h1>
-      <div class="nav"><button class="prev">‹ Prev</button><input type="date" aria-label="Pick a date"><button class="today">Today</button><button class="next">Next ›</button></div>
+    <div class="date"><h1><span class="day-label"></span> <span class="caret" aria-hidden="true">▾</span><input type="date" aria-label="Pick a date"></h1>
+      <div class="nav"><button class="prev">‹ Prev</button><button class="today">Today</button><button class="next">Next ›</button></div>
     </div>
     <div class="tabs"></div>
     <div class="read"><h2></h2><div class="tr"></div><div class="passage"></div></div>
@@ -56,7 +56,7 @@ export function createApp(root, deps = {}) {
 
   function renderHeader() {
     const readings = getReadings(plan, day);
-    $('h1').textContent = day.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
+    $('.day-label').textContent = day.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
     $('input[type=date]').value = toIso(day);
     $('.today').classList.toggle('is-today', toIso(day) === toIso(new Date()));
     $('.tabs').style.setProperty('--cols', String(readings.length));
@@ -217,6 +217,8 @@ export function createApp(root, deps = {}) {
   $('.prev').onclick = () => selectDay(shiftDay(day, -1));
   $('.next').onclick = () => selectDay(shiftDay(day, 1));
   $('.today').onclick = () => selectDay(new Date());
+  // Tapping the input opens the picker on phones; desktop browsers need to be asked.
+  $('input[type=date]').onclick = () => { try { $('input[type=date]').showPicker?.(); } catch { /* the input still works by keyboard */ } };
   $('input[type=date]').onchange = (e) => { const d = fromIso(e.target.value); if (d) selectDay(d); };
   $('.tabs').onclick = (e) => { const t = e.target.closest('.tab'); if (t) selectTab(+t.dataset.i); };
 

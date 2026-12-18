@@ -496,3 +496,34 @@ describe('plan picker', () => {
     expect(box.querySelector('select[aria-label=Plan]')).not.toBeNull();
   });
 });
+
+describe('date heading picker', () => {
+  const setup = () => {
+    const root = document.createElement('div');
+    createApp(root, { fetchPassage: async () => ({}) });
+    return root;
+  };
+
+  it('puts the date picker on the heading, not in the button row', () => {
+    const root = setup();
+    expect(root.querySelector('h1 input[type=date]')).not.toBeNull();
+    expect(root.querySelector('.nav input')).toBeNull();
+    expect(root.querySelector('h1 .day-label').textContent).not.toBe('');
+  });
+
+  it('opens the picker when the heading is clicked, for desktop browsers', () => {
+    const root = setup();
+    const input = root.querySelector('h1 input[type=date]');
+    let opened = 0;
+    input.showPicker = () => { opened++; };
+    input.click();
+    expect(opened).toBe(1);
+  });
+
+  it('ignores a browser that cannot open the picker from script', () => {
+    const root = setup();
+    const input = root.querySelector('h1 input[type=date]');
+    input.showPicker = () => { throw new Error('not allowed'); };
+    expect(() => input.onclick()).not.toThrow();
+  });
+});

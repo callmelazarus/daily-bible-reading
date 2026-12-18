@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Date picker options</title>
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#2b2622;--mute:#7a6f65;--line:#e7dfd3;--accent:#8a4b2a;--accent-soft:#f3e6dc}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1815;--card:#26221e;--ink:#efe8df;--mute:#a09488;--line:#3a342e;--accent:#e0a37c;--accent-soft:#3a2d24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,sans-serif;padding:24px}
+.options{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.option{width:360px;max-width:100%}
+.option>h2{font-size:16px;margin:0}
+.option>p{font-size:13px;color:var(--mute);margin:2px 0 10px;min-height:3em}
+.phone{border:1px solid var(--line);border-radius:28px;padding:16px 12px}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+.top{display:flex;justify-content:space-between;margin-bottom:20px}
+.tools{display:flex;gap:6px}.tools button{min-width:38px}
+.date{text-align:center;margin:16px 0}
+h1{margin:0;font:600 26px Georgia,serif}
+.nav{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.today.is-today{color:var(--accent)}
+.title{background:none;border:0;padding:0;font:600 24px Georgia,serif}
+.title span{font-size:14px;color:var(--mute)}
+.arrows{display:flex;align-items:center;justify-content:space-between}
+.arrows h1{font-size:22px}
+.quiet{background:none;border:0;color:var(--mute);font-size:14px;padding:4px 8px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+.tabs div{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 2px;text-align:center;font-weight:600;font-size:14px}
+.tabs div:first-child{background:var(--accent-soft);border-color:var(--accent)}
+.read{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.read button{margin-top:6px;background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.read b{display:block;text-align:left;font:600 20px Georgia,serif}
+input[type=date]{position:absolute;opacity:0;width:1px;height:1px;border:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="options">
+
+  <section class="option" data-option="a">
+    <h2>A. Calendar icon</h2>
+    <p>Same row as now, with the date box shrunk to 📅. Smallest change.</p>
+    <div class="phone">
+      <div class="top"><button>📖 Plans ▾</button><div class="tools"><button>−</button><button>+</button><button>NIV ▾</button></div></div>
+      <div class="date">
+        <h1></h1>
+        <div class="nav"><button class="prev">‹ Prev</button><button class="pick" aria-label="Pick a date">📅</button><button class="today">Today</button><button class="next">Next ›</button></div>
+      </div>
+      <input type="date">
+      <div class="tabs"><div>OT</div><div>NT</div><div>Psalm</div><div>Prov</div></div>
+      <div class="read"><b>Genesis 1</b><button>Show verses</button></div>
+    </div>
+  </section>
+
+  <section class="option" data-option="b">
+    <h2>B. Tap the date heading</h2>
+    <p>The heading is the picker. The row below has three buttons.</p>
+    <div class="phone">
+      <div class="top"><button>📖 Plans ▾</button><div class="tools"><button>−</button><button>+</button><button>NIV ▾</button></div></div>
+      <div class="date">
+        <button class="title pick" aria-label="Pick a date"><h1 style="display:inline;font-size:24px"></h1> <span>▾</span></button>
+        <div class="nav"><button class="prev">‹ Prev</button><button class="today">Today</button><button class="next">Next ›</button></div>
+      </div>
+      <input type="date">
+      <div class="tabs"><div>OT</div><div>NT</div><div>Psalm</div><div>Prov</div></div>
+      <div class="read"><b>Genesis 1</b><button>Show verses</button></div>
+    </div>
+  </section>
+
+  <section class="option" data-option="c">
+    <h2>C. Arrows beside the date</h2>
+    <p>Prev and Next flank the heading. Pick and Today are quiet links. Most compact.</p>
+    <div class="phone">
+      <div class="top"><button>📖 Plans ▾</button><div class="tools"><button>−</button><button>+</button><button>NIV ▾</button></div></div>
+      <div class="date">
+        <div class="arrows"><button class="prev" aria-label="Previous day">‹</button><h1></h1><button class="next" aria-label="Next day">›</button></div>
+        <div class="nav" style="margin-top:6px"><button class="quiet pick">📅 Pick date</button><button class="quiet today">Today</button></div>
+      </div>
+      <input type="date">
+      <div class="tabs"><div>OT</div><div>NT</div><div>Psalm</div><div>Prov</div></div>
+      <div class="read"><b>Genesis 1</b><button>Show verses</button></div>
+    </div>
+  </section>
+
+</div>
+<script>
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+for (const box of document.querySelectorAll('.option')) {
+  const $ = (s) => box.querySelector(s);
+  const input = $('input[type=date]');
+  let day = new Date();
+  const render = () => {
+    const c = box.dataset.option === 'c'; // shorter form so it fits between the arrows
+    $('h1').textContent = day.toLocaleDateString(undefined, { weekday: c ? 'short' : 'long', month: c ? 'short' : 'long', day: 'numeric' });
+    $('.today').classList.toggle('is-today', iso(day) === iso(new Date()));
+    input.value = iso(day);
+  };
+  const shift = (n) => { day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + n); render(); };
+  $('.prev').onclick = () => shift(-1);
+  $('.next').onclick = () => shift(1);
+  $('.today').onclick = () => { day = new Date(); render(); };
+  $('.pick').onclick = () => input.showPicker();
+  input.onchange = () => { if (input.value) { day = new Date(input.value + 'T00:00'); render(); } };
+  render();
+}
+</script>
+</body>
+</html>
