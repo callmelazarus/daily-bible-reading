@@ -1,8 +1,11 @@
 # Progress
 
-Last updated: 2026-12-17
+Last updated: 2026-12-19
 
 ## Log
+
+### 2026-12-19 — M'Cheyne plan
+- Added the M'Cheyne calendar as a third plan (`plans/mcheyne.json`, from `mcheynelan.pdf`): 365 days, four readings each. Checked that it covers the Old Testament once and the New Testament and Psalms twice. Fixed one misprint (March 6 shows 2 Corinthians 1, meant 5) and the spelling "Phillipians"; Isaiah 9:7 is read on two days as printed. Permission to republish the calendar is unchecked.
 
 ### 2026-12-17 — Built: tap to show, Continue, chronological plan
 - Filled the verse of the day list with the owner's 39 references on hope, plus Romans 5:1 (40 entries). Job 13:15a is stored as the whole verse (13:15).
@@ -49,14 +52,14 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Plan data:** `plans/one-year-bible.json`, all 365 days parsed from the One Year Bible PDF (4 readings per day).
 - **UI:** responsive page ported from the mockup. Date, Prev/Next, date picker, Today button, four reading tabs (sticky), dark mode, phone and desktop layouts. Today button text is tinted when viewing today.
 - **Tap to show and Continue:** opening or changing day makes no API call; Show verses loads the open reading, other tabs load when tapped; Continue reading loads the rest of a reading over 200 verses (one call per tap).
-- **Plans:** One Year and Chronological Bible-in-a-Year, chosen on the landing page (not saved); tabs follow each day's 1 to 4 readings.
+- **Plans:** One Year, Chronological Bible-in-a-Year and M'Cheyne, chosen on the landing page (not saved); tabs follow each day's 1 to 4 readings.
 - **Translations:** NIV (default) and NLT through API.Bible, chosen from the header dropdown and remembered per device. Footer shows the copyright notice API.Bible returns for each passage.
 - **Passage function:** `/api/passage` takes `q` (reference), `t` (translation) and, to continue, `part` and `from`. It only accepts references from the registered plans, in canonical form, with no other query params. The key stays server-side (`API_BIBLE_KEY`).
 - **Text size:** − / + buttons left of the translation dropdown, six steps (85% to 175%), remembered per device.
 - **Favicon:** sword emoji (🗡️) as the browser tab icon. The phone home-screen icon is still the brown book square.
 - **Install to phone:** web manifest, icons and a service worker that caches the app shell only, never passage text.
 - **Local dev:** `npm run dev` also serves `/api/passage` (reads `.env.local`).
-- **Tests:** 119 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
+- **Tests:** 136 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
 - **Review:** whole-branch review done; the two Important findings (quota abuse via query params, scroll to top on switch) were fixed.
 - **Abuse protection:** per-visitor rate limit added by the owner on `/api/passage` in the Vercel Firewall (2026-12-16). The exact limit and action are set in the Vercel dashboard and are not recorded here.
 

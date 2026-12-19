@@ -1,6 +1,6 @@
 # Daily Bible Reading
 
-Shows the daily readings of a Bible reading plan, in the NIV (default) or NLT, with day navigation. Two plans: The One Year® Bible Reading Plan and the Chronological Bible-in-a-Year plan.
+Shows the daily readings of a Bible reading plan, in the NIV (default) or NLT, with day navigation. Three plans: The One Year® Bible Reading Plan, the Chronological Bible-in-a-Year plan and the M'Cheyne Bible Reading Calendar.
 Static Vite page + one Vercel function (`/api/passage`) that holds the API.Bible key.
 
 Deployed site: https://daily-bible-reading-5solas.vercel.app/
@@ -32,7 +32,7 @@ All passage text comes from [API.Bible](https://scripture.api.bible/), which pro
 
 ## Known limits
 - Passage text is never cached by the service worker; `/api/passage` sends a 1-hour CDN cache header. Check the NIV/NLT license terms before relying on that.
-- The One Year plan is © Tyndale House Publishers, used by permission; the chronological schedule is © Back to the Bible (Joni and Friends). Permission to use either in a public app has not been checked, so this app is for personal use.
+- The One Year plan is © Tyndale House Publishers, used by permission; the chronological schedule is © Back to the Bible (Joni and Friends). The M'Cheyne calendar (1842) is in the layout by David F. Haslam (www.mcheyne.info). Permission to use any of these in a public app has not been checked, so this app is for personal use.
 - The copyright notice shown in the footer is the one API.Bible returns with each passage.
 
 ## Verse of the day
