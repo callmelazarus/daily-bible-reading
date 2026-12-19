@@ -37,7 +37,11 @@ export function createApp(root, deps = {}) {
     <div class="tabs"></div>
     <div class="read"><h2></h2><div class="tr"></div><div class="passage"></div></div>
     <div class="cr"><span class="pc"></span><br><span class="pcr"></span></div>
-    <dialog class="plan-info" aria-labelledby="plan-info-title"><div class="body"><h2 id="plan-info-title"></h2><div class="text"></div><div class="source">Source: <a target="_blank" rel="noopener noreferrer"></a></div><button class="close">Close</button></div></dialog>
+    <dialog class="plan-info" aria-labelledby="plan-info-title"><div class="body"><h2 id="plan-info-title"></h2>
+      <div class="info-tabs" role="tablist"><button class="show-about" role="tab">About</button><button class="show-all" role="tab">Full plan</button></div>
+      <div class="panel about" role="tabpanel"><div class="text"></div><div class="source">Source: <a target="_blank" rel="noopener noreferrer"></a></div></div>
+      <div class="panel all" role="tabpanel" hidden><div class="months"></div><div class="month" hidden><button class="to-months">‹ Months</button><h3></h3><ul></ul></div></div>
+      <button class="close" autofocus>Close</button></div></dialog>
   </div>`;
   const $ = (s) => root.querySelector(s);
   $('select[aria-label=Translation]').value = translation;
@@ -62,7 +66,49 @@ export function createApp(root, deps = {}) {
   $('.plan-info .source a').href = plan.link.url;
   $('.plan-info .source a').textContent = plan.link.label;
   const closeInfo = () => (dialog.close ? dialog.close() : dialog.removeAttribute('open'));
-  $('.info').onclick = () => (dialog.showModal ? dialog.showModal() : dialog.setAttribute('open', ''));
+  // Keeps a verse or chapter range such as 1:1-2:25 from breaking across lines at its hyphen.
+  const whatToRead = (text) => {
+    const el = Object.assign(document.createElement('span'), { className: 'what' });
+    el.append(...text.split(/([\d:]+-[\d:]+[;,]?)/).map((bit, i) => (i % 2 ? Object.assign(document.createElement('span'), { className: 'range', textContent: bit }) : bit)));
+    return el;
+  };
+  // The year is browsed a month at a time: twelve buttons, then that month's days.
+  const monthName = (m) => new Date(2025, m - 1, 1).toLocaleDateString(undefined, { month: 'long' }); // any non-leap year
+  const showMonths = () => {
+    $('.plan-info .months').hidden = false;
+    $('.plan-info .month').hidden = true;
+    $('.plan-info .all').scrollTop = 0;
+  };
+  const showMonth = (m) => {
+    $('.plan-info .month h3').textContent = monthName(m);
+    $('.plan-info .month ul').replaceChildren(...plan.days.filter((d) => d.month === m).map((d) => {
+      const row = document.createElement('li');
+      const when = new Date(2025, m - 1, d.day).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+      row.append(
+        Object.assign(document.createElement('span'), { className: 'when', textContent: when }),
+        whatToRead(d.readings.map((r) => r.ref).join('; ')),
+      );
+      return row;
+    }));
+    $('.plan-info .months').hidden = true;
+    $('.plan-info .month').hidden = false;
+    $('.plan-info .all').scrollTop = 0;
+  };
+  $('.plan-info .months').append(...Array.from({ length: 12 }, (_, i) => Object.assign(document.createElement('button'), { textContent: monthName(i + 1), onclick: () => showMonth(i + 1) })));
+  $('.to-months').onclick = showMonths;
+  const showPanel = (name) => {
+    if (name === 'all') showMonths();
+    for (const n of ['about', 'all']) {
+      $(`.plan-info .${n}`).hidden = n !== name;
+      $(`.show-${n}`).setAttribute('aria-selected', String(n === name));
+    }
+  };
+  $('.show-about').onclick = () => showPanel('about');
+  $('.show-all').onclick = () => showPanel('all');
+  $('.info').onclick = () => {
+    showPanel('about');
+    if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
+  };
   $('.plan-info .close').onclick = closeInfo;
   // The box fills the dialog, so a click on the dialog itself is a tap on the backdrop.
   dialog.onclick = (e) => { if (e.target === dialog) closeInfo(); };

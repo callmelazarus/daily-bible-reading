@@ -77,10 +77,25 @@ sup{color:var(--accent);font:600 11px sans-serif;margin-right:3px}
 .tools .info{width:30px;min-width:30px;height:30px;padding:0;margin-right:4px;border-radius:50%;font:italic 600 16px/1 Georgia,serif;color:var(--mute)}
 .plan-info{width:min(420px,calc(100% - 32px));padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
 .plan-info::backdrop{background:rgba(0,0,0,.45)}
-.plan-info .body{padding:22px}
+/* a fixed height, so the box does not jump between tabs; the open panel scrolls */
+.plan-info .body{display:flex;flex-direction:column;height:min(560px,calc(100vh - 48px));height:min(560px,calc(100dvh - 48px));padding:22px}
+.info-tabs{display:flex;gap:18px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.info-tabs button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;margin-bottom:-1px;padding:4px 2px 8px;color:var(--mute)}
+.info-tabs button[aria-selected=true]{border-bottom-color:var(--accent);color:var(--ink);font-weight:600}
+.plan-info .panel{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.plan-info .months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.plan-info .months[hidden]{display:none}
+.plan-info .months button{padding:14px 4px;font-size:15px}
+.plan-info .to-months{padding:4px 10px;font-size:14px}
+.plan-info h3{margin:12px 0 4px;font:600 17px Georgia,serif}
+.plan-info ul{list-style:none;margin:0;padding:0}
+.plan-info li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.45}
+.plan-info .range{white-space:nowrap}
+.info-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.plan-info .when{flex:0 0 52px;color:var(--mute)}
 .plan-info h2{margin:0 0 12px;font:600 20px Georgia,serif}
 .plan-info p{margin:0 0 12px;font:16px/1.6 Georgia,serif}
 .plan-info .source{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
 .plan-info .source a{color:var(--accent)}
-.plan-info .close{display:block;margin:18px 0 0 auto;padding:6px 16px}
+.plan-info .close{align-self:flex-end;margin-top:14px;padding:6px 16px}
 .plan-info .close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

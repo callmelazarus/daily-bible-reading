@@ -521,3 +521,69 @@ describe('plan source link', () => {
     }
   });
 });
+
+describe('plan info tabs', () => {
+  const q = (s) => root.querySelector(`.plan-info ${s}`);
+  const open = (planId) => { createApp(root, { fetchPassage: vi.fn(), planId }); root.querySelector('.info').click(); };
+
+  it('opens on About, with the full list hidden', () => {
+    open();
+    expect(q('.show-about').getAttribute('aria-selected')).toBe('true');
+    expect(q('.about').hidden).toBe(false);
+    expect(q('.all').hidden).toBe(true);
+  });
+
+  const buttons = () => [...q('.months').querySelectorAll('button')];
+  const rows = () => [...q('.month').querySelectorAll('li')];
+  const date = (m, d) => new Date(2025, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+
+  it('Full plan first shows one button per month and no days', () => {
+    open();
+    q('.show-all').click();
+    expect(q('.show-all').getAttribute('aria-selected')).toBe('true');
+    expect(q('.about').hidden).toBe(true);
+    expect(q('.all').hidden).toBe(false);
+    expect(buttons().map((b) => b.textContent)).toEqual(Array.from({ length: 12 }, (_, i) => new Date(2025, i, 1).toLocaleDateString(undefined, { month: 'long' })));
+    expect(q('.months').hidden).toBe(false);
+    expect(q('.month').hidden).toBe(true);
+    expect(rows()).toHaveLength(0);
+  });
+
+  it('a month button lists that month only, for every plan', () => {
+    for (const p of plans) {
+      open(p.id);
+      q('.show-all').click();
+      let total = 0;
+      for (let m = 1; m <= 12; m++) {
+        buttons()[m - 1].click();
+        expect(q('.months').hidden).toBe(true);
+        expect(q('.month').hidden).toBe(false);
+        const days = p.days.filter((d) => d.month === m);
+        expect(rows()).toHaveLength(days.length);
+        for (const i of [0, days.length - 1]) {
+          expect(rows()[i].querySelector('.when').textContent).toBe(date(m, days[i].day));
+          expect(rows()[i].querySelector('.what').textContent).toBe(days[i].readings.map((r) => r.ref).join('; '));
+        }
+        total += rows().length;
+        q('.to-months').click();
+        expect(q('.months').hidden).toBe(false);
+        expect(q('.month').hidden).toBe(true);
+      }
+      expect(total).toBe(365);
+    }
+  });
+
+  it('coming back to Full plan, or reopening, starts at the month buttons', () => {
+    open();
+    q('.show-all').click(); buttons()[2].click();
+    q('.show-about').click(); q('.show-all').click();
+    expect(q('.months').hidden).toBe(false);
+    buttons()[2].click();
+    q('.close').click();
+    root.querySelector('.info').click();
+    expect(q('.about').hidden).toBe(false);
+    q('.show-all').click();
+    expect(q('.months').hidden).toBe(false);
+    expect(buttons()).toHaveLength(12);
+  });
+});
