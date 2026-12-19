@@ -1,6 +1,6 @@
 # Daily Bible Reading
 
-Shows the daily readings of a Bible reading plan, in the NIV (default) or NLT, with day navigation. Three plans: The One Year® Bible Reading Plan, the Chronological Bible-in-a-Year plan and the M'Cheyne Bible Reading Calendar.
+Shows the daily readings of a Bible reading plan, in the NIV (default) or NLT, with day navigation. Three plans: The One Year® Bible Reading Plan, the Chronological Bible-in-a-Year plan and the M'Cheyne Bible Reading Plan.
 Static Vite page + one Vercel function (`/api/passage`) that holds the API.Bible key.
 
 Deployed site: https://daily-bible-reading-5solas.vercel.app/

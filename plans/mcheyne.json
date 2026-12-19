@@ -1,6 +1,8 @@
 {
   "id": "mcheyne",
-  "name": "M'Cheyne Bible Reading Calendar",
+  "name": "M'Cheyne Bible Reading Plan",
+  "description": ["Robert Murray M'Cheyne, a Scottish minister, drew up this plan for his congregation in 1842.", "Each day has four chapter readings from different parts of the Bible. In a year you read the Old Testament once, and the New Testament and Psalms twice.", "M'Cheyne meant two of the readings for the family together and two for private devotion."],
+  "link": {"label": "mcheyne.info", "url": "https://www.mcheyne.info"},
   "source": "Robert Murray M'Cheyne's Bible Reading Calendar (1842), laid out by David F. Haslam, www.mcheyne.info",
   "copyright": "Reading plan by Robert Murray M'Cheyne (1842); calendar layout by David F. Haslam, www.mcheyne.info.",
   "days": [

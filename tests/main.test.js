@@ -160,7 +160,7 @@ describe('createApp', () => {
     it('puts minus and plus just before the translation dropdown, starting at normal size', () => {
       createApp(root, { fetchPassage: async (r) => ok(r) });
       const tools = root.querySelector('.tools');
-      expect([...tools.children].map((e) => e.className || e.tagName)).toEqual(['size-down', 'size-up', 'SELECT']);
+      expect([...tools.children].map((e) => e.className || e.tagName)).toEqual(['info', 'size-down', 'size-up', 'SELECT']);
       expect(scale()).toBe('1');
     });
 
@@ -471,5 +471,53 @@ describe('date heading picker', () => {
     const input = root.querySelector('h1 input[type=date]');
     input.showPicker = () => { throw new Error('not allowed'); };
     expect(() => input.onclick()).not.toThrow();
+  });
+});
+
+describe('plan info', () => {
+  const info = () => root.querySelector('.plan-info');
+
+  it('has an info button just before the text size buttons, with the dialog closed', () => {
+    createApp(root, { fetchPassage: vi.fn() });
+    expect(root.querySelector('.info').nextElementSibling).toBe(root.querySelector('.size-down'));
+    expect(info().open).toBe(false);
+  });
+
+  it('describes the open plan, then closes again, without any request', () => {
+    for (const p of plans) {
+      const fetchPassage = vi.fn();
+      createApp(root, { fetchPassage, planId: p.id });
+      root.querySelector('.info').click();
+      expect(info().open).toBe(true);
+      expect(info().querySelector('h2').textContent).toBe(p.name);
+      expect(p.description.length).toBeGreaterThan(0);
+      expect([...info().querySelectorAll('p')].map((e) => e.textContent)).toEqual(p.description);
+      info().querySelector('.close').click();
+      expect(info().open).toBe(false);
+      expect(fetchPassage).not.toHaveBeenCalled();
+    }
+  });
+
+  it('closes on a tap outside the box but not inside it', () => {
+    createApp(root, { fetchPassage: vi.fn() });
+    root.querySelector('.info').click();
+    info().querySelector('p').click();
+    expect(info().open).toBe(true);
+    info().click(); // a tap on the backdrop targets the dialog element itself
+    expect(info().open).toBe(false);
+  });
+});
+
+describe('plan source link', () => {
+  it('ends each description with a link to the schedule it came from, opening in a new tab', () => {
+    for (const p of plans) {
+      createApp(root, { fetchPassage: vi.fn(), planId: p.id });
+      const a = root.querySelector('.plan-info .source a');
+      expect(p.link.url).toMatch(/^https:\/\//);
+      expect(a.getAttribute('href')).toBe(p.link.url);
+      expect(a.textContent).toBe(p.link.label);
+      expect(a.target).toBe('_blank');
+      expect(a.rel).toBe('noopener noreferrer');
+    }
   });
 });

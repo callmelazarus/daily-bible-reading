@@ -1,6 +1,8 @@
 {
   "id": "chronological-bible-in-a-year",
   "name": "Chronological Bible-in-a-Year",
+  "description": ["Follows the Bible roughly in the order the events happened, so the books are not read in their usual order.", "Each day has one to four readings, and in a year you read the whole Bible."],
+  "link": {"label": "joniandfriends.org (PDF)", "url": "https://www.joniandfriends.org/wp-content/uploads/2019/06/Radio_Bible-Reading-Plan_01-19.pdf"},
   "source": "https://www.joniandfriends.org/wp-content/uploads/2019/06/Radio_Bible-Reading-Plan_01-19.pdf",
   "copyright": "Chronological Bible-in-a-Year Reading Schedule, Joni and Friends Through the Bible. Copyright © Back to the Bible, backtothebible.org.",
   "days": [

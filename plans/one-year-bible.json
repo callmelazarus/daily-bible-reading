@@ -1,6 +1,8 @@
 {
   "id": "one-year-bible",
   "name": "The One Year® Bible Reading Plan",
+  "description": ["Each day has four readings: Old Testament, New Testament, a Psalm and a few verses of Proverbs.", "In a year you read the Old Testament, New Testament and Proverbs once, and the Psalms twice."],
+  "link": {"label": "bibleinayearonline.com", "url": "https://bibleinayearonline.com"},
   "source": "https://bibleinayearonline.com",
   "copyright": "The One Year® Bible Reading Plan. Copyright © 1985, 1986, 1987, 1989, 1991, 1996, 2004, Tyndale House Publishers. Used by permission of Tyndale House Publishers. All rights reserved.",
   "days": [

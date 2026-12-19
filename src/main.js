@@ -26,6 +26,7 @@ export function createApp(root, deps = {}) {
     <div class="top">
       <button class="back">‹ Plans</button>
       <div class="tools">
+        <button class="info" aria-label="About this plan" aria-haspopup="dialog">i</button>
         <button class="size-down" aria-label="Smaller text">−</button><button class="size-up" aria-label="Larger text">+</button>
         <select aria-label="Translation">${Object.entries(TRANSLATIONS).map(([k, t]) => `<option value="${k}">${k.toUpperCase()}</option>`).join('')}</select>
       </div>
@@ -36,6 +37,7 @@ export function createApp(root, deps = {}) {
     <div class="tabs"></div>
     <div class="read"><h2></h2><div class="tr"></div><div class="passage"></div></div>
     <div class="cr"><span class="pc"></span><br><span class="pcr"></span></div>
+    <dialog class="plan-info" aria-labelledby="plan-info-title"><div class="body"><h2 id="plan-info-title"></h2><div class="text"></div><div class="source">Source: <a target="_blank" rel="noopener noreferrer"></a></div><button class="close">Close</button></div></dialog>
   </div>`;
   const $ = (s) => root.querySelector(s);
   $('select[aria-label=Translation]').value = translation;
@@ -53,6 +55,17 @@ export function createApp(root, deps = {}) {
   $('.size-down').onclick = () => bump(-1);
   $('.size-up').onclick = () => bump(1);
   applyScale();
+
+  const dialog = $('.plan-info');
+  $('#plan-info-title').textContent = plan.name;
+  $('.plan-info .text').replaceChildren(...plan.description.map((text) => Object.assign(document.createElement('p'), { textContent: text })));
+  $('.plan-info .source a').href = plan.link.url;
+  $('.plan-info .source a').textContent = plan.link.label;
+  const closeInfo = () => (dialog.close ? dialog.close() : dialog.removeAttribute('open'));
+  $('.info').onclick = () => (dialog.showModal ? dialog.showModal() : dialog.setAttribute('open', ''));
+  $('.plan-info .close').onclick = closeInfo;
+  // The box fills the dialog, so a click on the dialog itself is a tap on the backdrop.
+  dialog.onclick = (e) => { if (e.target === dialog) closeInfo(); };
 
   function renderHeader() {
     const readings = getReadings(plan, day);
