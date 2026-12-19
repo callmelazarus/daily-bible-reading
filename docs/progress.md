@@ -5,6 +5,7 @@ Last updated: 2026-12-19
 ## Log
 
 ### 2026-12-19 — M'Cheyne plan
+- On phones the One Year tabs now read OT and NT instead of Old Testament and New Testament; wider screens are unchanged.
 - Added a round "i" button left of − / + on the reading screen. It opens a small dialog describing the open plan (`description` in each plan's JSON; wording drafted by Claude for the owner to edit). Closes with Close, Esc or a tap outside.
 - The dialog ends with a "Source" link to where the plan's schedule came from (`link` in each plan's JSON), opening in a new tab. All three addresses loaded when checked.
 - The dialog now has two tabs: About (the description and source) and Full plan (twelve month buttons; each opens that month's dates and readings, with ‹ Months to go back).
@@ -64,7 +65,7 @@ Working web app on branch `feature/app` (pushed to GitHub, not yet merged to `ma
 - **Favicon:** sword emoji (🗡️) as the browser tab icon. The phone home-screen icon is still the brown book square.
 - **Install to phone:** web manifest, icons and a service worker that caches the app shell only, never passage text.
 - **Local dev:** `npm run dev` also serves `/api/passage` (reads `.env.local`).
-- **Tests:** 144 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
+- **Tests:** 145 tests passing (dates, plan lookup, reference conversion, API function, UI, service worker).
 - **Review:** whole-branch review done; the two Important findings (quota abuse via query params, scroll to top on switch) were fixed.
 - **Abuse protection:** per-visitor rate limit added by the owner on `/api/passage` in the Vercel Firewall (2026-12-16). The exact limit and action are set in the Vercel dashboard and are not recorded here.
 

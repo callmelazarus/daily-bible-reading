@@ -6,6 +6,7 @@ import { renderLanding } from './landing.js';
 import { TRANSLATIONS, DEFAULT_TRANSLATION } from '../lib/bible.js';
 
 const SCALES = [0.85, 1, 1.15, 1.3, 1.5, 1.75];
+const PHONE_LABELS = { 'Old Testament': 'OT', 'New Testament': 'NT' }; // too long for a phone-width tab
 
 export function createApp(root, deps = {}) {
   const fetchPassage = deps.fetchPassage || defaultFetch;
@@ -122,7 +123,7 @@ export function createApp(root, deps = {}) {
     $('.pcr').textContent = plan.copyright;
     $('.tabs').innerHTML = readings.map((r, i) => {
       const label = r.ref.startsWith(r.label) ? '' : `<div class="k">${r.label}</div>`; // skip a label that just repeats the reference
-      return `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${r.label}</div>${label}<div class="r">${r.ref}</div></button>`;
+      return `<button class="tab${i === tab ? ' on' : ''}" data-i="${i}"><div class="s">${PHONE_LABELS[r.label] || r.label}</div>${label}<div class="r">${r.ref}</div></button>`;
     }).join('');
     $('.read h2').textContent = readings[tab].ref;
     $('.tr').textContent = TRANSLATIONS[translation].name;

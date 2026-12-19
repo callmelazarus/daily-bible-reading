@@ -424,7 +424,7 @@ describe('createApp', () => {
 
     it('tabs show each reading\'s own label, and drop a label that just repeats the reference', () => {
       const app = createApp(root, { fetchPassage: async (r) => ok(r) });
-      expect([...root.querySelectorAll('.tab .s')].map((e) => e.textContent)).toEqual(['Old Testament', 'New Testament', 'Psalm', 'Proverbs']);
+      expect([...root.querySelectorAll('.tab .s')].map((e) => e.textContent)).toEqual(['OT', 'NT', 'Psalm', 'Proverbs']);
       const chrono = createApp(root, { planId: CHRONO, fetchPassage: async (r) => ok(r) });
       chrono.selectDay(new Date(2026, 4, 4));
       expect([...root.querySelectorAll('.tab .s')].map((e) => e.textContent)).toEqual(['2 Samuel', '2 Samuel', '1 Chronicles']);
@@ -585,5 +585,14 @@ describe('plan info tabs', () => {
     q('.show-all').click();
     expect(q('.months').hidden).toBe(false);
     expect(buttons()).toHaveLength(12);
+  });
+});
+
+describe('phone tab labels', () => {
+  it('shortens Old and New Testament on the phone label only', () => {
+    createApp(root, { fetchPassage: vi.fn(), planId: 'one-year-bible' });
+    const texts = (s) => [...root.querySelectorAll(`.tab ${s}`)].map((e) => e.textContent);
+    expect(texts('.s')).toEqual(['OT', 'NT', 'Psalm', 'Proverbs']);
+    expect(texts('.k').slice(0, 2)).toEqual(['Old Testament', 'New Testament']);
   });
 });
