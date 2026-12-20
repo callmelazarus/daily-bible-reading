@@ -5,6 +5,7 @@ Last updated: 2026-12-19
 ## Log
 
 ### 2026-12-19 — M'Cheyne plan
+- Added a README section explaining the CDN caching and how it saves API calls (owner's request).
 - On phones the One Year tabs now read OT and NT instead of Old Testament and New Testament; wider screens are unchanged.
 - Added a round "i" button left of − / + on the reading screen. It opens a small dialog describing the open plan (`description` in each plan's JSON; wording drafted by Claude for the owner to edit). Closes with Close, Esc or a tap outside.
 - The dialog ends with a "Source" link to where the plan's schedule came from (`link` in each plan's JSON), opening in a new tab. All three addresses loaded when checked.
