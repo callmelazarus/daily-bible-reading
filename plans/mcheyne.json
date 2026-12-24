@@ -1,7 +1,7 @@
 {
   "id": "mcheyne",
   "name": "M'Cheyne Bible Reading Plan",
-  "description": ["Robert Murray M'Cheyne, a Scottish minister, drew up this plan for his congregation in 1842.", "Each day has four chapter readings from different parts of the Bible. In a year you read the Old Testament once, and the New Testament and Psalms twice.", "M'Cheyne meant two of the readings for the family together and two for private devotion."],
+  "description": ["Robert Murray M'Cheyne (1813-1843) was a Scottish minister at St Peter's Church in Dundee. He drew up this plan for his congregation in 1842 and died the next year, aged 29.", "Each day has four chapter readings from different parts of the Bible. In a year you read the Old Testament once, and the New Testament and Psalms twice.", "M'Cheyne meant two of the readings for the family together and two for private devotion, so a household could read together and each person could also read alone.", "He wanted the whole congregation reading the same passages on the same day, so they could pray for one another and talk over what they had read.", "The calendar follows the date, not the day you started. If you miss a day, carry on with today's readings instead of catching up."],
   "link": {"label": "mcheyne.info", "url": "https://www.mcheyne.info"},
   "source": "Robert Murray M'Cheyne's Bible Reading Calendar (1842), laid out by David F. Haslam, www.mcheyne.info",
   "copyright": "Reading plan by Robert Murray M'Cheyne (1842); calendar layout by David F. Haslam, www.mcheyne.info.",

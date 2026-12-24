@@ -1,8 +1,11 @@
 # Progress
 
-Last updated: 2026-12-19
+Last updated: 2026-12-23
 
 ## Log
+
+### 2026-12-23 — M'Cheyne info
+- Expanded the M'Cheyne plan's info text from three paragraphs to five (who he was, the four readings, family and private reading, the shared congregation reading, and how to carry on after a missed day). Wording drafted by Claude for the owner to edit.
 
 ### 2026-12-19 — M'Cheyne plan
 - Added a README section explaining the CDN caching and how it saves API calls (owner's request).
